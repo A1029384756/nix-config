@@ -59,6 +59,7 @@
 				openssh.authorizedKeys.keys = [
 					"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC/ZbPqfUBjnhwW859snOnvqmuvaVtfNq5kuSpn/zOmV"
 				];
+				openssh.authorizedKeys.keyFiles = [ ../../keys/vista-ssh.pub ];
 				extraGroups = [ "wheel" "render" "video" "podman" ];
 				initialHashedPassword = "$y$j9T$2DyEjQxPoIjTkt8zCoWl.0$3mHxH.fqkCgu53xa0vannyu4Cue3Q7xL4CrUhMxREKC"; # Password.123
 				shell = pkgs.fish;

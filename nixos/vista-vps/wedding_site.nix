@@ -17,10 +17,11 @@ in
 			}
 		];
 		bindMounts."/etc/ssh/ssh_host_ed25519_key".isReadOnly = true;
+		bindMounts."/var/lib/agenix/host.key".isReadOnly = true;
 
 		config = { config, lib, pkgs, ... }: {
 			imports = [ inputs.agenix.nixosModules.default ];
-			age.identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
+			age.identityPaths = [ "/var/lib/agenix/host.key" ];
 			age.secrets.wedding_site.file = ../../secrets/wedding_site.age;
 
 			nixpkgs.config.allowUnfree = true;

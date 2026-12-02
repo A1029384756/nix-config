@@ -32,6 +32,7 @@
 		openssh.authorizedKeys.keys = [
 			"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC/ZbPqfUBjnhwW859snOnvqmuvaVtfNq5kuSpn/zOmV haydengray@fedora"
 		];
+		openssh.authorizedKeys.keyFiles = [ ../../keys/vista-ssh.pub ];
 		extraGroups = [ "wheel" ];
 		initialHashedPassword = "$y$j9T$2DyEjQxPoIjTkt8zCoWl.0$3mHxH.fqkCgu53xa0vannyu4Cue3Q7xL4CrUhMxREKC"; # Password.123
 		shell = pkgs.fish;
@@ -57,7 +58,7 @@
 		wheelNeedsPassword = false;
 	};
 
-	age.identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
+	age.identityPaths = [ "/var/lib/agenix/host.key" ];
 	age.secrets.tailscale.file = ../../secrets/tailscale.age;
 	services = {
 		fail2ban.enable = true;

@@ -1,30 +1,37 @@
 let
-  haydengray = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC/ZbPqfUBjnhwW859snOnvqmuvaVtfNq5kuSpn/zOmV";
-  vista = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILckIr4ijZRcH/qVyx7pg0Qssfn242pzArywz737vipS";
-  vista-vps = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGXsOVZ4CtLCSIBo1Fw/SXQJPQMwFSpQIfgr1SGyKV7o";
-	minibubbles = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIILt1GUpCQs0ltyH2MSY5UJxVdZHcHc+DAIbPSG3R+gh";
+  key = f: builtins.replaceStrings [ "\n" ] [ "" ] (builtins.readFile f);
+
+	haydengray  = key ../keys/agenix.pub;
+	vista       = key ../keys/vista.pub;
+	vista-vps   = key ../keys/vista-vps.pub;
+	minibubbles = key ../keys/minibubbles.pub;
+
+	shared-keys      = vista-keys ++ vista-vps-keys ++ minibubbles-keys;
+	vista-keys       = [ haydengray vista ];
+	vista-vps-keys   = [ haydengray vista-vps ];
+	minibubbles-keys = [ haydengray minibubbles ];
 in
 {
 	# shared
-	"tailscale.age".publicKeys = [ haydengray vista vista-vps ];
+	"tailscale.age".publicKeys = shared-keys;
 	# vista
-  "nextcloud_admin.age".publicKeys = [ haydengray vista ];
-  "nextcloud_whiteboard.age".publicKeys = [ haydengray vista ];
-	"onlyoffice.age".publicKeys = [ haydengray vista ];
-  "vaultwarden.age".publicKeys = [ haydengray vista ];
-  "pocket-id.age".publicKeys = [ haydengray vista ];
-  "headscale.age".publicKeys = [ haydengray vista ];
-	"headscale-dns.age".publicKeys = [ haydengray vista ];
-	"restic-repo.age".publicKeys = [ haydengray vista ];
-	"restic-password.age".publicKeys = [ haydengray vista ];
-	"restic-env.age".publicKeys = [ haydengray vista ];
-	"caddy.age".publicKeys = [ haydengray vista ];
-	"valheim.age".publicKeys = [ haydengray vista ];
-	"searxng.age".publicKeys = [ haydengray vista ];
-	"forgejo-mail.age".publicKeys = [ haydengray vista ];
-	"forgejo-runner-vista.age".publicKeys = [ haydengray vista ];
+  "nextcloud_admin.age".publicKeys = vista-keys;
+  "nextcloud_whiteboard.age".publicKeys = vista-keys;
+	"onlyoffice.age".publicKeys = vista-keys;
+  "vaultwarden.age".publicKeys = vista-keys;
+  "pocket-id.age".publicKeys = vista-keys;
+  "headscale.age".publicKeys = vista-keys;
+	"headscale-dns.age".publicKeys = vista-keys;
+	"restic-repo.age".publicKeys = vista-keys;
+	"restic-password.age".publicKeys = vista-keys;
+	"restic-env.age".publicKeys = vista-keys;
+	"caddy.age".publicKeys = vista-keys;
+	"valheim.age".publicKeys = vista-keys;
+	"searxng.age".publicKeys = vista-keys;
+	"forgejo-mail.age".publicKeys = vista-keys;
+	"forgejo-runner-vista.age".publicKeys = vista-keys;
 	# vista-vps
-  "wedding_site.age".publicKeys = [ haydengray vista-vps ];
+  "wedding_site.age".publicKeys = vista-vps-keys;
 	# minibubbles
-	"forgejo-runner-minibubbles.age".publicKeys = [ haydengray minibubbles ];
+	"forgejo-runner-minibubbles.age".publicKeys = minibubbles-keys;
 }

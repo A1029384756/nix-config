@@ -1,5 +1,5 @@
 { inputs, ... }:
 {
 	imports = [ inputs.agenix.nixosModules.default ];
-	age.identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
+	age.identityPaths = [ "/var/lib/agenix/host.key" ];
 }

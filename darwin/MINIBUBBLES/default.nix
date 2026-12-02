@@ -5,7 +5,7 @@
     ../modules/window_tiling
 		./forgejo.nix
   ];
-	age.identityPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
+	age.identityPaths = [ "/var/lib/agenix/host.key" ];
   users.users.${user} = {
 		home = "/Users/${user}";
 		uid = 501;
