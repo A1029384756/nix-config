@@ -65,7 +65,7 @@ in
 					];
 				};
 				onlyofficedocumentserver.containerConfig = {
-					image = "docker.io/onlyoffice/documentserver:9.3";
+					image = "docker.io/onlyoffice/documentserver:10.0";
 					autoUpdate = "registry";
 					pod = pods.onlyoffice.ref;
 					environmentFiles = [
