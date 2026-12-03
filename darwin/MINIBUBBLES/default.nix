@@ -9,6 +9,7 @@
   users.users.${user} = {
 		home = "/Users/${user}";
 		uid = 501;
+		openssh.authorizedKeys.keyFiles = [ ../../keys/vista-ssh.pub ];
 	};
   ids.gids.nixbld = 350;
 

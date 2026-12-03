@@ -77,7 +77,6 @@
 		groups.nezzy = {};
 	};
 
-
 	programs.fish.enable = true;
 	system.stateVersion = "25.05";
 	hardware.enableRedistributableFirmware = true;
