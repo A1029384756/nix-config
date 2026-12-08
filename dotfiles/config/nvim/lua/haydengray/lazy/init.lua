@@ -20,6 +20,21 @@ return {
 		},
 	},
 	{
+		'hiphish/rainbow-delimiters.nvim',
+		config = function()
+			require('rainbow-delimiters.setup').setup({
+				highlight = {
+					'RainbowDelimiterRed',
+					'RainbowDelimiterYellow',
+					'RainbowDelimiterBlue',
+					'RainbowDelimiterOrange',
+					'RainbowDelimiterViolet',
+					'RainbowDelimiterCyan',
+				}
+			})
+		end,
+	},
+	{
 		'lewis6991/gitsigns.nvim',
 		opts = {
 			signs = {
