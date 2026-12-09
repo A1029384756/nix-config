@@ -11,8 +11,8 @@
 		headscale = {
 			package = inputs.headscale.packages.${pkgs.stdenv.hostPlatform.system}.default;
 			enable = true;
-			port = 8296;
 			settings = {
+				listen_addr = "0.0.0.0:8296";
 				server_url = "https://headscale.cstring.dev";
 				dns = { 
 					base_domain = "tailnet.cstring.dev"; 
@@ -25,14 +25,14 @@
 						propagation_timeout = "45s";
 						provider = {
 							name = "cloudflare";
-							api_token_path = config.age.secrets.headscale-dns.path;
+							api_token = "file:${config.age.secrets.headscale-dns.path}";
 						};
 					};
 				};
 				oidc = {
 					issuer = "https://pocketid.cstring.dev";
 					client_id = "42a4d1a7-83f1-4c25-8a37-617642c52da5";
-					client_secret_path = config.age.secrets.headscale.path;
+					client_secret = "file:${config.age.secrets.headscale.path}";
 					pkce.enabled = true;
 				};
 			};

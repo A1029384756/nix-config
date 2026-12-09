@@ -13,5 +13,5 @@
 
   programs.home-manager.enable = true;
   systemd.user.startServices = "sd-switch";
-  home.stateVersion = "26.05";
+  home.stateVersion = "27.05";
 }
