@@ -11,7 +11,7 @@
 	config = {
 		isWork = true;
 		fonts.fontconfig.enable = true;
-		home.stateVersion = "26.05";
+		home.stateVersion = "27.05";
 		programs.home-manager.enable = true;
 		programs.man = {
 			package = pkgs.man;
