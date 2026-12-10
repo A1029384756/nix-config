@@ -1,7 +1,8 @@
-vim.keymap.set('n', '<Esc>', ':noh<CR>', {
+vim.keymap.set('n', '<Esc>', '<Cmd>nohlsearch<CR><Esc>', {
 	desc = 'remove highlighting'
 })
-vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', {
+
+vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n><Esc>', {
 	desc = 'exit terminal mode'
 })
 
