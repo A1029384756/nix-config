@@ -26,7 +26,14 @@
 		];
 	};
 
-	services.openssh.enable = true;
+	services.openssh = {
+		enable = true;
+		settings = {
+			PasswordAuthentication = false;
+			KbdInteractiveAuthentication = false;
+			PermitRootLogin = "no";
+		};
+	};
 	users.users.${user} = {
 		isNormalUser = true;
 		openssh.authorizedKeys.keys = [
