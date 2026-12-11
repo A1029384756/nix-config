@@ -14,6 +14,7 @@
 					ORCA_WEB_MAX_JOBS = "2";
 					ORCA_WEB_PRINTER_NETWORK = "lan";
 					PANCAKE_STAGE_CACHE_MAX_MB = "1024";
+					ORCA_WEB_ALLOWED_HOSTS = "slicer.cstring.dev";
 				};
 				publishPorts = [ "6868:6868" ];
 			};
