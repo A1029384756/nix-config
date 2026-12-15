@@ -24,8 +24,6 @@ function dnf
 end
 
 fish_add_path ~/.local/bin/
-fish_add_path ~/Odin
-fish_add_path ~/ols
 
 switch (uname)
   case Darwin
