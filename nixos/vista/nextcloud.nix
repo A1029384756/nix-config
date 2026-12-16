@@ -9,7 +9,7 @@ in
 	age.secrets.onlyoffice.file = ../../secrets/onlyoffice.age;
 	virtualisation.quadlet =
 		let
-			inherit (config.virtualisation.quadlet) pods volumes;
+			inherit (config.virtualisation.quadlet) pods volumes networks;
 			inherit (config.age) secrets;
 		in
 		{
@@ -64,6 +64,19 @@ in
 						secrets.nextcloud.path
 					];
 				};
+				ncharp.containerConfig = {
+					image = "ghcr.io/nextcloud/nextcloud-appapi-harp:release";
+					autoUpdate = "registry";
+					pod = pods.nextcloud.ref;
+					volumes = [ "/run/podman/podman.sock:/var/run/docker.sock" ];
+					environments = {
+						NC_INSTANCE_URL = "https://${nextcloudhost}";
+						HP_TRUSTED_PROXY_IPS = "10.200.0.0/24";
+					};
+					environmentFiles = [
+						secrets.nextcloud.path
+					];
+				};
 				onlyofficedocumentserver.containerConfig = {
 					image = "docker.io/onlyoffice/documentserver:10.0";
 					autoUpdate = "registry";
@@ -89,6 +102,11 @@ in
 						"9000:80"
 						# whiteboard
 						"9002:3002"
+						# harp (exapps)
+						"9003:8780"
+					];
+					networks = [
+						networks.nextcloud.ref
 					];
 				};
 				onlyoffice.podConfig = {
@@ -111,14 +129,24 @@ in
 					device = "/mnt/data/nextcloud/database";
 				};
 			};
+			networks.nextcloud.networkConfig= {
+				name = "nextcloud";
+				subnets = [ "10.200.0.0/24" ];
+			};
 		};
 
 	services.caddy.virtualHosts = {
 		${nextcloudhost}.extraConfig = ''
-			reverse_proxy localhost:9000
-
 			header {
 				Strict-Transport-Security "max-age=15552000; includeSubDomains; preload"
+			}
+
+			handle /exapps/* {
+				reverse_proxy localhost:9003
+			}
+
+			handle {
+				reverse_proxy localhost:9000
 			}
 		'';
 		${officehost}.extraConfig = ''
