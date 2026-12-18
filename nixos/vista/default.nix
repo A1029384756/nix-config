@@ -30,15 +30,22 @@
 		hostPlatform = "x86_64-linux";
 	};
 
-	nix.settings = {
-		experimental-features = [
-			"nix-command"
-			"flakes"
-		];
-		trusted-users = [ user ];
-		substituters = [
-			"https://cache.nixos.org"
-		];
+	nix = {
+		settings = {
+			experimental-features = [
+				"nix-command"
+				"flakes"
+			];
+			trusted-users = [ user ];
+			substituters = [
+				"https://cache.nixos.org"
+			];
+		};
+		gc = {
+			automatic = true;
+			updates = "weekly";
+			options = "--delete-older-than 14d";
+		};
 	};
 
 	vista.tailnetIp = "100.64.0.5";
