@@ -43,7 +43,7 @@
 		};
 		gc = {
 			automatic = true;
-			updates = "weekly";
+			dates = "weekly";
 			options = "--delete-older-than 14d";
 		};
 	};
