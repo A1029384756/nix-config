@@ -7,7 +7,8 @@
 			./disko-config.nix
 			./foundry.nix
 			./caddy.nix
-			./wedding_site.nix
+			./wedding-site.nix
+			./tailscale.nix
 		];
 
 	nixpkgs.config.allowUnfree = true;
@@ -70,16 +71,8 @@
 	};
 
 	age.identityPaths = [ "/var/lib/agenix/host.key" ];
-	age.secrets.tailscale.file = ../../secrets/tailscale.age;
 	services = {
 		fail2ban.enable = true;
-		tailscale = {
-			enable = true;
-			authKeyFile = config.age.secrets.tailscale.path;
-			extraUpFlags = [
-				"--login-server=https://headscale.cstring.dev"
-			];
-		};
 		rex.loginServer = {
 			enable = true;
 			accounts.${user}.principals = [ "tailscale:${user}@cstring.dev" ];

@@ -32,6 +32,7 @@ in
 	"forgejo-runner-vista.age".publicKeys = vista-keys;
 	# vista-vps
   "wedding_site.age".publicKeys = vista-vps-keys;
+	"mullvad-exit.age".publicKeys = vista-vps-keys;
 	# minibubbles
 	"forgejo-runner-minibubbles.age".publicKeys = minibubbles-keys;
 }
