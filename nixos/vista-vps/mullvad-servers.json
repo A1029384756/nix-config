@@ -1,0 +1,2118 @@
+{
+ "al-tia-wg-001": {
+  "endpoint": "45.142.26.2:51820",
+  "publicKey": "ofyfRvMPB0PPIGGItNL+5tNdvTKXuWye5CfjPgPNvQ8="
+ },
+ "al-tia-wg-002": {
+  "endpoint": "62.101.165.2:51820",
+  "publicKey": "Ny/8wG/vmSH3/bbyIER+8w32oGQBRGIcTnXtg+O90Cc="
+ },
+ "al-tia-wg-003": {
+  "endpoint": "45.142.26.126:51820",
+  "publicKey": "rWiQxq5lAWD8v/bws9ITSAvThyZW8cR2x+Ins9ZvvRo="
+ },
+ "al-tia-wg-004": {
+  "endpoint": "62.101.165.126:51820",
+  "publicKey": "x62J1c4gfHu/bF3DSjwIjC0qOE3azRG03i/YW6bOEGY="
+ },
+ "ar-bue-wg-001": {
+  "endpoint": "149.22.83.2:51820",
+  "publicKey": "1WN0Mqa0Azw7cYYEamHPgHXE8SuylNIG2QobZKOaclA="
+ },
+ "ar-bue-wg-002": {
+  "endpoint": "149.22.83.31:51820",
+  "publicKey": "gGrdozNHVCnmcX5x8OPOXfnyZ+TZWqD9GlHl1kRekyA="
+ },
+ "at-vie-wg-001": {
+  "endpoint": "146.70.116.130:51820",
+  "publicKey": "GLqlOTVJCyRpJx3vgR3ykTPNJLGKNytHXu61zBWIAls="
+ },
+ "at-vie-wg-002": {
+  "endpoint": "135.136.51.2:51820",
+  "publicKey": "FSGkeqzoy8fWkGcGl5nrYeiQG04C511+qdH5iMramxE="
+ },
+ "at-vie-wg-003": {
+  "endpoint": "135.136.51.130:51820",
+  "publicKey": "HsWJFTCpoe7niGs8EOMI2/ES4Q4MuhqLIoRc9QLSpSk="
+ },
+ "at-vie-wg-101": {
+  "endpoint": "185.24.11.130:51820",
+  "publicKey": "dj3qNfJfA4dWXsWokPcDh4oo6xaPtOTPfbr5UzHKZ0M="
+ },
+ "at-vie-wg-102": {
+  "endpoint": "185.24.11.159:51820",
+  "publicKey": "DANFtH+sFB19BnW1CYEwZ2pOIt7P8nLjSadjpS2rLWE="
+ },
+ "au-adl-wg-301": {
+  "endpoint": "103.214.20.50:51820",
+  "publicKey": "rm2hpBiN91c7reV+cYKlw7QNkYtME/+js7IMyYBB2Aw="
+ },
+ "au-adl-wg-302": {
+  "endpoint": "103.214.20.130:51820",
+  "publicKey": "e4jouH8n4e8oyi/Z7d6lJLd6975hlPZmnynJeoU+nWM="
+ },
+ "au-adl-wg-303": {
+  "endpoint": "103.214.20.162:51820",
+  "publicKey": "X9vdIZG69ZDU4Wf05T8F+C+NuWeYOgojmOVeASdiIWo="
+ },
+ "au-bne-wg-301": {
+  "endpoint": "103.216.220.18:51820",
+  "publicKey": "1H/gj8SVNebAIEGlvMeUVC5Rnf274dfVKbyE+v5G8HA="
+ },
+ "au-bne-wg-302": {
+  "endpoint": "103.216.220.34:51820",
+  "publicKey": "z+JG0QA4uNd/wRTpjCqn9rDpQsHKhf493omqQ5rqYAc="
+ },
+ "au-bne-wg-303": {
+  "endpoint": "103.216.220.66:51820",
+  "publicKey": "AdUQ6vk1e1SMzlLpgwmg86A0SSj8YGrJE2UWlflGtCg="
+ },
+ "au-mel-wg-401": {
+  "endpoint": "163.47.16.146:51820",
+  "publicKey": "ju0S2nDmiOrSm1H68SRTB4mtt2U8SKROprE83VCoF1Y="
+ },
+ "au-mel-wg-402": {
+  "endpoint": "163.47.16.150:51820",
+  "publicKey": "j9xeIW+vE1DQAglbr00Vw1ePp6ueWklZ+Qx+KuyoBwQ="
+ },
+ "au-mel-wg-403": {
+  "endpoint": "163.47.16.154:51820",
+  "publicKey": "OQzxEZxEnLI85WF81VFO4tg9+fEBZ1dL+vckw2VYPxk="
+ },
+ "au-per-wg-001": {
+  "endpoint": "158.173.123.2:51820",
+  "publicKey": "IUX8+21VQCeIwa1eLTcpottsIf2aDWFwBSyoZ6jn9C8="
+ },
+ "au-per-wg-003": {
+  "endpoint": "158.173.123.161:51820",
+  "publicKey": "SiCa/5nX0KFwI7R+CR+HTCM3FhIxNt4Fx0a8l01KF04="
+ },
+ "au-syd-wg-001": {
+  "endpoint": "146.70.200.2:51820",
+  "publicKey": "4JpfHBvthTFOhCK0f5HAbzLXAVcB97uAkuLx7E8kqW0="
+ },
+ "au-syd-wg-002": {
+  "endpoint": "146.70.141.194:51820",
+  "publicKey": "lUeDAOy+iAhZDuz5+6zh0Co8wZcs3ahdu2jfqQoDW3E="
+ },
+ "au-syd-wg-003": {
+  "endpoint": "146.70.200.194:51820",
+  "publicKey": "LXuRwa9JRTt2/UtldklKGlj/IVLORITqgET4II4DRkU="
+ },
+ "au-syd-wg-101": {
+  "endpoint": "103.136.147.3:51820",
+  "publicKey": "NKP4jSvSDZg5HJ3JxpGYMxIYt7QzoxSFrU2F0m1ZxwA="
+ },
+ "au-syd-wg-102": {
+  "endpoint": "103.136.147.65:51820",
+  "publicKey": "w825smx7YI9/SrwSYGdsuwD1Qt5UsS/CyaGTjwSYljU="
+ },
+ "au-syd-wg-103": {
+  "endpoint": "103.136.147.129:51820",
+  "publicKey": "poOHsF6v91yURxDrNe/P/adyNUqsRGzhFIioyBYUPww="
+ },
+ "au-syd-wg-104": {
+  "endpoint": "103.136.147.197:51820",
+  "publicKey": "61Ovy3ObuHqllZK/P/5cOWZnY26SY2csmjzVK1q+fFs="
+ },
+ "au-syd-wg-301": {
+  "endpoint": "136.176.238.3:51820",
+  "publicKey": "bQIQLk9zVOZLEGJsQOMu0K3rCMc85gExkS/0b1tSVBk="
+ },
+ "au-syd-wg-302": {
+  "endpoint": "136.176.238.61:51820",
+  "publicKey": "6tTqSMUVPhaMsFFdphijwdura5RnNOzlz33Ekp1oCmc="
+ },
+ "au-syd-wg-303": {
+  "endpoint": "136.176.238.119:51820",
+  "publicKey": "RK/eoKsyX4fu7iJ9F5mTf07en/WgYOMAtPGivKTntlw="
+ },
+ "au-syd-wg-304": {
+  "endpoint": "136.176.238.177:51820",
+  "publicKey": "gXZZhcHfOD7FtnwTw8APUnccwMTVQYDNs4bbjHGS3CI="
+ },
+ "be-bru-wg-101": {
+  "endpoint": "91.90.123.2:51820",
+  "publicKey": "GE2WP6hmwVggSvGVWLgq2L10T3WM2VspnUptK5F4B0U="
+ },
+ "be-bru-wg-102": {
+  "endpoint": "194.110.115.34:51820",
+  "publicKey": "IY+FKw487MEWqMGNyyrT4PnTrJxce8oiGNHT0zifam8="
+ },
+ "be-bru-wg-103": {
+  "endpoint": "194.110.115.2:51820",
+  "publicKey": "b5A1ela+BVI+AbNXz7SWekZHvdWWpt3rqUKTJj0SqCU="
+ },
+ "bg-sof-wg-001": {
+  "endpoint": "146.70.188.130:51820",
+  "publicKey": "J8KysHmHZWqtrVKKOppneDXSks/PDsB1XTlRHpwiABA="
+ },
+ "bg-sof-wg-002": {
+  "endpoint": "135.136.38.2:51820",
+  "publicKey": "dg+Fw7GnKvDPBxFpnj1KPoNIu1GakuVoDJjKRni+pRU="
+ },
+ "bg-sof-wg-003": {
+  "endpoint": "146.70.188.2:51820",
+  "publicKey": "ug2e9Pdp5imXjuefrKqmYYzfMnC83whlLBj7eFi81UI="
+ },
+ "br-for-wg-001": {
+  "endpoint": "98.98.12.178:51820",
+  "publicKey": "CiPqGvrQidRVmKc6T8TORsAAZtQbsGzNEAKyd1iVlWY="
+ },
+ "br-for-wg-002": {
+  "endpoint": "98.98.12.182:51820",
+  "publicKey": "qXISz0Kl4oC0sypcjD6hIxplv8zzZGIJPQZc4/EGz2k="
+ },
+ "br-sao-wg-201": {
+  "endpoint": "169.150.198.66:51820",
+  "publicKey": "8c9M6w1BQbgMVr/Zgrj4GwSdU6q3qfQfWs17kMLC9y4="
+ },
+ "br-sao-wg-202": {
+  "endpoint": "169.150.198.79:51820",
+  "publicKey": "jWURoz8SLBUlRTQnAFTA/LDZUTpvlO0ghiVWH7MgaHQ="
+ },
+ "br-sao-wg-301": {
+  "endpoint": "147.90.89.3:51820",
+  "publicKey": "mWkFN+rnHoC8l/i4p1pj6E8aSZVYnJNu/68F/dhs4xM="
+ },
+ "br-sao-wg-302": {
+  "endpoint": "147.90.89.61:51820",
+  "publicKey": "Xv1QvURPbgywITL6MNVhbYtfZXTm0lR98SPaf3AXeCc="
+ },
+ "br-sao-wg-304": {
+  "endpoint": "147.90.89.177:51820",
+  "publicKey": "hmO6+lN2CrWMFdpiPtSZ3oPRmcsJlpIi00P+c5p6rQQ="
+ },
+ "ca-mtr-wg-001": {
+  "endpoint": "146.70.198.66:51820",
+  "publicKey": "TUCaQc26/R6AGpkDUr8A8ytUs/e5+UVlIVujbuBwlzI="
+ },
+ "ca-mtr-wg-002": {
+  "endpoint": "146.70.198.130:51820",
+  "publicKey": "7X6zOgtJfJAK8w8C3z+hekcS9Yf3qK3Bp4yx56lqxBQ="
+ },
+ "ca-mtr-wg-003": {
+  "endpoint": "146.70.198.194:51820",
+  "publicKey": "57Zu2qPzRScZWsoC2NhXgz0FiC0HiKkbEa559sbxB3k="
+ },
+ "ca-mtr-wg-004": {
+  "endpoint": "188.241.176.194:51820",
+  "publicKey": "Cc5swfQ9f2tAgLduuIqC3bLbwDVoOFkkETghsE6/twA="
+ },
+ "ca-mtr-wg-201": {
+  "endpoint": "62.93.167.130:51820",
+  "publicKey": "m1DF8sQgOBo+vfdl1//sCvu2TnsHKdRzfsiszbBZQzs="
+ },
+ "ca-mtr-wg-202": {
+  "endpoint": "62.93.167.160:51820",
+  "publicKey": "NqU0AZRAYH1p8BDUbirqITPJX47WYJsyxO73RHcEjEQ="
+ },
+ "ca-mtr-wg-301": {
+  "endpoint": "23.234.120.2:51820",
+  "publicKey": "iV7uZuw8vbqrW/p4YhsxkIxXaUuI4Uj2hTl8TaJZfAA="
+ },
+ "ca-mtr-wg-302": {
+  "endpoint": "23.234.120.127:51820",
+  "publicKey": "ihfPUEJ+SOFLzpb6ATGKX1/aAOA2MiTgm36yxmMdNUs="
+ },
+ "ca-mtr-wg-303": {
+  "endpoint": "23.234.121.2:51820",
+  "publicKey": "jS8Wn97oET0rNFD9yIoJIahbVfMc6aubJq6G7+C1PBs="
+ },
+ "ca-mtr-wg-304": {
+  "endpoint": "23.234.121.127:51820",
+  "publicKey": "zY8NKWC/zDdNBBFFtH3acoZAJj2BD/AYZVOUiIRZric="
+ },
+ "ca-mtr-wg-305": {
+  "endpoint": "23.234.122.2:51820",
+  "publicKey": "vHxqoUcH2dHqphHD6Kj74gf8+SldQ/S2XP1nbasTSkQ="
+ },
+ "ca-mtr-wg-306": {
+  "endpoint": "23.234.122.127:51820",
+  "publicKey": "R4SOqKLtNuNSPg1L9/4mK56nahUN9uEFleuZorBXOjM="
+ },
+ "ca-mtr-wg-307": {
+  "endpoint": "23.234.123.2:51820",
+  "publicKey": "MRbFe1jzuvCprXrnW2H6TpQnWx5MBwjYS+iIAhtrejc="
+ },
+ "ca-mtr-wg-308": {
+  "endpoint": "23.234.123.127:51820",
+  "publicKey": "lyOeQQ2eGQgEdV+uH/S7UPOPMCsRWkDSQiZhPTUT0AI="
+ },
+ "ca-tor-wg-001": {
+  "endpoint": "178.249.214.2:51820",
+  "publicKey": "HjcUGVDXWdrRkaKNpc/8494RM5eICO6DPyrhCtTv9Ws="
+ },
+ "ca-tor-wg-002": {
+  "endpoint": "178.249.214.15:51820",
+  "publicKey": "iqZSgVlU9H67x/uYE5xsnzLCDXf7FL9iMfyKfl6WsV8="
+ },
+ "ca-tor-wg-201": {
+  "endpoint": "23.234.84.2:51820",
+  "publicKey": "94nJF3WyWKsZQOFhWWco8cjBOrSYADsMSTeivfbWQyw="
+ },
+ "ca-tor-wg-202": {
+  "endpoint": "23.234.84.127:51820",
+  "publicKey": "vr/sAm+36c3N8jWfo14Sw6El0xJeSvu/soU/8JWSb3U="
+ },
+ "ca-tor-wg-203": {
+  "endpoint": "23.234.85.2:51820",
+  "publicKey": "kpXVJa66qgBFlwCmHx6siJT3R9afvtbjdDOTKkkbiUI="
+ },
+ "ca-tor-wg-204": {
+  "endpoint": "23.234.85.127:51820",
+  "publicKey": "APcoI2H2zdWIMdVYXslcJm4zzgePc4PESsDHgkm0UnQ="
+ },
+ "ca-tor-wg-205": {
+  "endpoint": "23.234.86.2:51820",
+  "publicKey": "iePZCguBaIxO/7gqQGDDYwl6YzMZj5910nK2Q9bDP14="
+ },
+ "ca-tor-wg-206": {
+  "endpoint": "23.234.86.127:51820",
+  "publicKey": "PGPyMyMPZ7Lue4pvFK7hlavToQ5FfBODmQBoiaUZ40I="
+ },
+ "ca-tor-wg-207": {
+  "endpoint": "23.234.87.2:51820",
+  "publicKey": "8VmxIxjz5W44ubaBuIt5JEngh7fKCvdmdG9WBN2oqhw="
+ },
+ "ca-van-wg-201": {
+  "endpoint": "104.193.135.196:51820",
+  "publicKey": "hYbb2NQKB0g2RefngdHl3bfaLImUuzeVIv2i1VCVIlQ="
+ },
+ "ca-van-wg-202": {
+  "endpoint": "104.193.135.100:51820",
+  "publicKey": "wGqcNxXH7A3bSptHZo7Dfmymy/Y30Ea/Zd47UkyEbzo="
+ },
+ "ca-van-wg-301": {
+  "endpoint": "149.22.81.194:51820",
+  "publicKey": "BzYINbABQiSbRLDZIlmgsLgL88offQJCEH3JkcjRGUk="
+ },
+ "ca-van-wg-302": {
+  "endpoint": "149.22.81.207:51820",
+  "publicKey": "EOOkxbmbdHmjb8F45s33yKrIzKWH6lGIgJf2kTOxwFw="
+ },
+ "ca-yyc-wg-201": {
+  "endpoint": "38.240.225.36:51820",
+  "publicKey": "L4RcVwk0cJJp2u8O9+86sdyUpxfYnr+ME57Ex0RY1Wo="
+ },
+ "ca-yyc-wg-202": {
+  "endpoint": "38.240.225.68:51820",
+  "publicKey": "u9J/fzrSqM2aEFjTs91KEKgBsaQ/I/4XkIP1Z/zYkXA="
+ },
+ "ch-zrh-wg-001": {
+  "endpoint": "193.32.127.71:51820",
+  "publicKey": "chvEpRH+05o+ESv8QLzNyY3Phirsym0mUvF03Kt7oCo="
+ },
+ "ch-zrh-wg-002": {
+  "endpoint": "193.32.127.70:51820",
+  "publicKey": "cq9ktmbTZwxYCrCSxV8SItOjRhJhLoYYkPThlifkkVI="
+ },
+ "ch-zrh-wg-003": {
+  "endpoint": "193.32.127.72:51820",
+  "publicKey": "WHsy9kByfDzRtM1V/uDR2BFNUXqouU61vHdHnrgBMzI="
+ },
+ "ch-zrh-wg-004": {
+  "endpoint": "193.32.127.69:51820",
+  "publicKey": "+gmNrLlaJW+Ggpu1R3LMJWqDzXumLMJSuBaXRBjTn00="
+ },
+ "ch-zrh-wg-201": {
+  "endpoint": "179.43.189.66:51820",
+  "publicKey": "66NPINP4+1AlojLP0J6O9GxdloiegNnGMV4Yit9Kzg0="
+ },
+ "ch-zrh-wg-202": {
+  "endpoint": "46.19.136.226:51820",
+  "publicKey": "gSLSfY2zNFRczxHndeda258z+ayMvd7DqTlKYlKWJUo="
+ },
+ "ch-zrh-wg-401": {
+  "endpoint": "138.199.6.194:51820",
+  "publicKey": "45ud3I5O6GmPXTrMJiqkiPMI/ubucDqzGaiq3CHJXk8="
+ },
+ "ch-zrh-wg-402": {
+  "endpoint": "138.199.6.207:51820",
+  "publicKey": "7VCMEE+Oljm/qKfQJSUCOYPtRSwdOnuPyqo5Vob+GRY="
+ },
+ "ch-zrh-wg-403": {
+  "endpoint": "138.199.6.220:51820",
+  "publicKey": "Jmhds6oPu6/j94hjllJCIaKLDyWu6V+ZNRrVVFhWJkI="
+ },
+ "ch-zrh-wg-404": {
+  "endpoint": "138.199.6.233:51820",
+  "publicKey": "zfNQqDyPmSUY8+20wxACe/wpk4Q5jpZm5iBqjXj2hk8="
+ },
+ "ch-zrh-wg-501": {
+  "endpoint": "146.70.134.2:51820",
+  "publicKey": "VJpcmr3mqxLTmaq30TM9qkpHrU9N6K49naPdapx3two="
+ },
+ "ch-zrh-wg-502": {
+  "endpoint": "135.136.18.194:51820",
+  "publicKey": "6rXNS6RlZ9YLZQjaEbfzAmt/6izpuMg/8LYI9jBK+i0="
+ },
+ "ch-zrh-wg-503": {
+  "endpoint": "77.243.184.2:51820",
+  "publicKey": "ybC4yewkIBN+x530P5iiDdZs3mhY6xHIZOlVHMSobg0="
+ },
+ "ch-zrh-wg-504": {
+  "endpoint": "77.243.184.130:51820",
+  "publicKey": "5ioE7vTw80KVx0S/zYOZonR5ZkR+uiNJogR9Pyqtwzg="
+ },
+ "cl-scl-wg-001": {
+  "endpoint": "149.88.104.2:51820",
+  "publicKey": "03qeK7CSn6wcMzfqilmVt6Tf81VZIPWnSG04euSkyxM="
+ },
+ "cl-scl-wg-002": {
+  "endpoint": "149.88.104.15:51820",
+  "publicKey": "rn9O+cXj0WQgZAkGCoYvvWgzaB5GcOaVfke3WKsp1Ro="
+ },
+ "co-bog-wg-001": {
+  "endpoint": "154.47.16.34:51820",
+  "publicKey": "iaMa84nCHK+v4TnQH4h2rxkqwwxemORXM12VbJDRZSU="
+ },
+ "co-bog-wg-002": {
+  "endpoint": "154.47.16.47:51820",
+  "publicKey": "IZDwbG9C/NrOOGVUrn+fDaPr8ZwD/yhvST7XWGk1ln8="
+ },
+ "cz-prg-wg-101": {
+  "endpoint": "135.136.123.130:51820",
+  "publicKey": "JVy0QF6Vqe4KsNkKo35g9tgtsyFwkZ+LSPZ6tsMnlXk="
+ },
+ "cz-prg-wg-103": {
+  "endpoint": "135.136.123.2:51820",
+  "publicKey": "oGrxKzqWiPqYoFlW4TQJ1W5kWwNLZ/JV3kZReTsMkDw="
+ },
+ "cz-prg-wg-201": {
+  "endpoint": "178.249.209.162:51820",
+  "publicKey": "5FZW+fNA2iVBSY99HFl+KjGc9AFVNE+UFAedLNhu8lc="
+ },
+ "cz-prg-wg-202": {
+  "endpoint": "178.249.209.175:51820",
+  "publicKey": "ReGrGPKDHri64D7qeXmgcLzjsTJ0B/yM7eekFz1P/34="
+ },
+ "de-ber-wg-001": {
+  "endpoint": "193.32.248.66:51820",
+  "publicKey": "0qSP0VxoIhEhRK+fAHVvmfRdjPs2DmmpOCNLFP/7cGw="
+ },
+ "de-ber-wg-002": {
+  "endpoint": "193.32.248.67:51820",
+  "publicKey": "8ov1Ws0ut3ixWDh9Chp7/WLVn9qC6/WVHtcBcuWBlgo="
+ },
+ "de-ber-wg-003": {
+  "endpoint": "193.32.248.68:51820",
+  "publicKey": "FojZmpH6DjNRwkDDPeSeFPOV9xKPJ1HmgTMkowZ1Lwg="
+ },
+ "de-ber-wg-004": {
+  "endpoint": "193.32.248.69:51820",
+  "publicKey": "34m7HVsChYI4i43ni8u2jUoIy0oqNGmKjbtqVhH9OVU="
+ },
+ "de-ber-wg-101": {
+  "endpoint": "152.233.51.3:51820",
+  "publicKey": "lUVTBgHSiV0p+c+fN+mbUHu6mDgbcGRB3xIgiVsP/HY="
+ },
+ "de-ber-wg-102": {
+  "endpoint": "152.233.51.33:51820",
+  "publicKey": "MtogyH8/s2OsJls9gmCi+HpJE+lqsA7Mj58f7pDihTA="
+ },
+ "de-ber-wg-103": {
+  "endpoint": "152.233.51.63:51820",
+  "publicKey": "3yls39oKxbK8/siowvAdUmIepBEqjUwuLOAVlcwuDxw="
+ },
+ "de-dus-wg-101": {
+  "endpoint": "80.66.197.3:51820",
+  "publicKey": "tX1zfo0TPh0pX1ALF9d5S7O1UjMtDWcT4/RXZ6cTJGw="
+ },
+ "de-dus-wg-102": {
+  "endpoint": "80.66.197.166:51820",
+  "publicKey": "Ett3njTwdDPA+fx7nUM9EmtAUWOXJ586P4OZFEsAAUc="
+ },
+ "de-dus-wg-103": {
+  "endpoint": "80.66.197.209:51820",
+  "publicKey": "ZIXlUzrzBFY0KsWI1bMHmXcct/nD3vaSLPgiBW2nc2A="
+ },
+ "de-fra-wg-001": {
+  "endpoint": "185.213.155.73:51820",
+  "publicKey": "HQHCrq4J6bSpdW1fI5hR/bvcrYa6HgGgwaa5ZY749ik="
+ },
+ "de-fra-wg-002": {
+  "endpoint": "185.213.155.74:51820",
+  "publicKey": "s1c/NsfnqnwQSxao70DY4Co69AFT9e0h88IFuMD5mjs="
+ },
+ "de-fra-wg-003": {
+  "endpoint": "185.209.196.73:51820",
+  "publicKey": "vVQKs2TeTbdAvl3sH16UWLSESncXAj0oBaNuFIUkLVk="
+ },
+ "de-fra-wg-004": {
+  "endpoint": "185.209.196.74:51820",
+  "publicKey": "tzYLWgBdwrbbBCXYHRSoYIho4dHtrm+8bdONU1I8xzc="
+ },
+ "de-fra-wg-101": {
+  "endpoint": "146.70.117.2:51820",
+  "publicKey": "wxbDlI3xb+Cc05XKb4usdKSzKe1byK7brmsHU2DJB14="
+ },
+ "de-fra-wg-103": {
+  "endpoint": "135.136.19.2:51820",
+  "publicKey": "V7g+GpphZny5CWgDdClejTQX3ImrYFRh+CVETeOWRBU="
+ },
+ "de-fra-wg-104": {
+  "endpoint": "135.136.19.130:51820",
+  "publicKey": "WPaUZB1eO0W/F4GMDk8uVgqQfS5q4P9F53/pbLmlDjs="
+ },
+ "de-fra-wg-201": {
+  "endpoint": "147.78.240.3:51820",
+  "publicKey": "vLWn2R52+g+StwlBf5PtbRM09VZl1AXi3yBKhgeI0Ws="
+ },
+ "de-fra-wg-202": {
+  "endpoint": "147.78.240.190:51820",
+  "publicKey": "QRycK8n6HLTv6F/1PDQOX42GVxEb2zJ+y0MVVaGeXT8="
+ },
+ "de-fra-wg-203": {
+  "endpoint": "176.119.150.3:51820",
+  "publicKey": "46oc58R5UuGfrcp+owNJztf4JEAgVKE+uBYjrxwg0ng="
+ },
+ "de-fra-wg-404": {
+  "endpoint": "169.150.211.175:51820",
+  "publicKey": "pS9m3Wn7CQHfYaalnIH9SRT8J8rtk2yo9fvYZQKktUA="
+ },
+ "de-fra-wg-405": {
+  "endpoint": "169.150.211.174:51820",
+  "publicKey": "YkUAizpzrr2xyEAvncA2QxPds9y/6w8Uw/yY0wdotCk="
+ },
+ "de-fra-wg-406": {
+  "endpoint": "169.150.211.173:51820",
+  "publicKey": "0SchktZgfNUc40L3E98CILBVFG2SUBBYhQeINBT7uCA="
+ },
+ "dk-cph-wg-001": {
+  "endpoint": "45.129.56.67:51820",
+  "publicKey": "egl+0TkpFU39F5O6r6+hIBMPQLOa8/t5CymOZV6CC3Y="
+ },
+ "dk-cph-wg-002": {
+  "endpoint": "45.129.56.68:51820",
+  "publicKey": "R5LUBgM/1UjeAR4lt+L/yA30Gee6/VqVZ9eAB3ZTajs="
+ },
+ "dk-cph-wg-102": {
+  "endpoint": "149.88.109.73:51820",
+  "publicKey": "oFSh/6OxGDc8LY+kCj9SNebPphDGM9UIeln0cseILxs="
+ },
+ "dk-cph-wg-401": {
+  "endpoint": "146.70.197.2:51820",
+  "publicKey": "6UAFQlD1APkuTwMTH1c9VnF4eIU6egbt6RTIUyWSGEI="
+ },
+ "dk-cph-wg-402": {
+  "endpoint": "146.70.197.130:51820",
+  "publicKey": "ML0NcFPqy+x+ZJg7y9vfh77hXAOtgueIqp1j+CJVrXM="
+ },
+ "ee-tll-wg-101": {
+  "endpoint": "213.232.112.3:51820",
+  "publicKey": "Abxw9kZlH8Stt7mWJ2rKeCQjVVdJpLvV6czby23FzmA="
+ },
+ "ee-tll-wg-102": {
+  "endpoint": "213.232.112.166:51820",
+  "publicKey": "TQi/1PpM98XRNEAYkyRR0lspDLg/SAarUkMclPDk52w="
+ },
+ "ee-tll-wg-103": {
+  "endpoint": "213.232.112.209:51820",
+  "publicKey": "jbqIQX8pY4hwoSNw6hZWoUFmyrj/zk1jhlZznPnSkwg="
+ },
+ "es-bcn-wg-001": {
+  "endpoint": "136.176.237.3:51820",
+  "publicKey": "asbfbY0oP07dBdmVNDSuO3o5rbkGnR56PkXTGXO7YFg="
+ },
+ "es-bcn-wg-002": {
+  "endpoint": "136.176.237.126:51820",
+  "publicKey": "SoTWu5Cf7JSfaPVftMrTVzeyICGc7oc+ODl6GfqzUHA="
+ },
+ "es-bcn-wg-101": {
+  "endpoint": "146.70.22.130:51820",
+  "publicKey": "gt7Aseim6plwp2WxHz+4UFOZLkz2LMj/g+ss0tMAIj8="
+ },
+ "es-bcn-wg-102": {
+  "endpoint": "135.136.126.2:51820",
+  "publicKey": "tTfcj6GfaWl8JK4XQkoi5Apqgi7XaP7+73hut/F1c3Y="
+ },
+ "es-bcn-wg-103": {
+  "endpoint": "135.136.126.130:51820",
+  "publicKey": "Tom+GYTekEBZZhYT1mUTkrRLrsyzwlN1Jwr9h5TBNx8="
+ },
+ "es-mad-wg-101": {
+  "endpoint": "45.134.213.194:51820",
+  "publicKey": "oPpPeyiQhUYqtOxwR387dmFfII8OK5LX2RPyns1rx2U="
+ },
+ "es-mad-wg-102": {
+  "endpoint": "45.134.213.207:51820",
+  "publicKey": "1Wo/cQeVHX2q9k95nxN+48lgkGLsPQ+uesRb/9XdY1Y="
+ },
+ "es-mad-wg-203": {
+  "endpoint": "146.70.74.98:51820",
+  "publicKey": "CEUbaXAA3Ps8gVTMeKUqfBJjH/BlFU4Cbcu534UcpAo="
+ },
+ "es-mad-wg-204": {
+  "endpoint": "135.136.16.130:51820",
+  "publicKey": "wm5CMcNkMDUZUwkOTxu77GWuAIW+2MgLkX5crELsfj0="
+ },
+ "es-mad-wg-205": {
+  "endpoint": "135.136.4.130:51820",
+  "publicKey": "iU/iHnlIwcV3J06NokgORdvooCjn2DpwtmN6xkgAA1Y="
+ },
+ "es-vlc-wg-001": {
+  "endpoint": "134.49.84.3:51820",
+  "publicKey": "aEObX8ThiHcN/Y40UqY8dXaGMJsVQUWhrEphbpuQRkw="
+ },
+ "es-vlc-wg-002": {
+  "endpoint": "134.49.84.126:51820",
+  "publicKey": "JEDqyG7iGjy/rYsE/9H7y0Sz8Sl+KWYYUvkPG7NnCjk="
+ },
+ "fi-hel-wg-001": {
+  "endpoint": "185.204.1.203:51820",
+  "publicKey": "veLqpZazR9j/Ol2G8TfrO32yEhc1i543MCN8rpy1FBA="
+ },
+ "fi-hel-wg-002": {
+  "endpoint": "185.204.1.211:51820",
+  "publicKey": "8BbP3GS01dGkN5ENk1Rgedxfd80friyVOABrdMgD3EY="
+ },
+ "fi-hel-wg-003": {
+  "endpoint": "185.204.1.219:51820",
+  "publicKey": "FKodo9V6BehkNphL+neI0g4/G/cjbZyYhoptSWf3Si4="
+ },
+ "fi-hel-wg-101": {
+  "endpoint": "193.138.7.137:51820",
+  "publicKey": "2S3G7Sm9DVG6+uJtlDu4N6ed5V97sTbA5dCSkUelWyk="
+ },
+ "fi-hel-wg-102": {
+  "endpoint": "193.138.7.157:51820",
+  "publicKey": "xeHVhXxyyFqUEE+nsu5Tzd/t9en+++4fVFcSFngpcAU="
+ },
+ "fi-hel-wg-103": {
+  "endpoint": "193.138.7.177:51820",
+  "publicKey": "Mlvu14bSD6jb7ajH/CiJ/IO8W+spB8H6VmdGkFGOcUQ="
+ },
+ "fi-hel-wg-104": {
+  "endpoint": "193.138.7.197:51820",
+  "publicKey": "keRQGHUbYP2qgDTbYqOsI9byfNb0LOpTZ/KdC67cJiA="
+ },
+ "fi-hel-wg-201": {
+  "endpoint": "185.65.133.5:51820",
+  "publicKey": "u+Ir9bnz8PtwXoJGQXvCxz6a+1NChEbBIox8KdWarxk="
+ },
+ "fi-hel-wg-202": {
+  "endpoint": "185.65.133.85:51820",
+  "publicKey": "hAbVKL5Q0285gJ28nMSfztw7/FXJb+cxiKD2NMgPpTM="
+ },
+ "fi-hel-wg-203": {
+  "endpoint": "185.65.133.165:51820",
+  "publicKey": "Ck25URxG+bxlgfJVZ0A6wm7xddltSu5t1yig3CgKBDM="
+ },
+ "fr-bod-wg-001": {
+  "endpoint": "134.49.82.3:51820",
+  "publicKey": "y6dcYS7MPeApbLoWLahjku5w5cufnNkwHzj1iwDPpS0="
+ },
+ "fr-bod-wg-002": {
+  "endpoint": "134.49.82.126:51820",
+  "publicKey": "ZBOJ2w5DqG35T1zjV/F1UgrXkDhNxObnwdm2FUwyu2o="
+ },
+ "fr-mrs-wg-001": {
+  "endpoint": "138.199.15.162:51820",
+  "publicKey": "MOk2OTDEaFFN4vsCAgf+qQi6IlY99nCeDEzpXyo65wg="
+ },
+ "fr-par-wg-001": {
+  "endpoint": "193.32.126.66:51820",
+  "publicKey": "ov323GyDOEHLT0sNRUUPYiE3BkvFDjpmi1a4fzv49hE="
+ },
+ "fr-par-wg-002": {
+  "endpoint": "193.32.126.67:51820",
+  "publicKey": "R5Ve+PJD24QjNXi2Dim7szwCiOLnv+6hg+WyTudAYmE="
+ },
+ "fr-par-wg-003": {
+  "endpoint": "193.32.126.68:51820",
+  "publicKey": "w4r/o6VImF7l0/De3JpOGnpzjAFv9wcCu8Rop5eZkWc="
+ },
+ "fr-par-wg-004": {
+  "endpoint": "193.32.126.69:51820",
+  "publicKey": "E/KjR7nlFouuRXh1pwGDr7iK2TAZ6c4K0LjjmA1A2Tc="
+ },
+ "fr-par-wg-101": {
+  "endpoint": "146.70.184.2:51820",
+  "publicKey": "py4bg/TO5waXCoytaDpddP/qkI0tS1Wv3yAcgZ/A4wA="
+ },
+ "fr-par-wg-102": {
+  "endpoint": "146.70.184.130:51820",
+  "publicKey": "gx9/WJPB3eu9nbbDA+gku9BPKhpAnJ0heaE2BZEr6Go="
+ },
+ "fr-par-wg-103": {
+  "endpoint": "185.244.213.2:51820",
+  "publicKey": "BKxcFQnXCpgpGk38nDIWKgl6oeABN3GyyreMrOY7qh4="
+ },
+ "fr-par-wg-301": {
+  "endpoint": "95.173.222.2:51820",
+  "publicKey": "gCYpOei4ZYsWJ3mOgCdQo6bnsRgdLNJR9SWEA69U7Gw="
+ },
+ "fr-par-wg-302": {
+  "endpoint": "95.173.222.31:51820",
+  "publicKey": "CpbLl0WVeiW+YbJKNod5khzAI03D2hX2dhq2CCYc2Xc="
+ },
+ "gb-glw-wg-001": {
+  "endpoint": "134.49.92.3:51820",
+  "publicKey": "xCPSxGj0QVKC637D8HpRsUUCaSfgAF4ephG/CjhQ2kU="
+ },
+ "gb-glw-wg-002": {
+  "endpoint": "134.49.92.126:51820",
+  "publicKey": "tX+LKwiFvZhGtbuJq8e62+/vhogHNqdAdjHeoOlWqws="
+ },
+ "gb-lon-wg-001": {
+  "endpoint": "141.98.252.67:51820",
+  "publicKey": "IJJe0TQtuQOyemL4IZn6oHEsMKSPqOuLfD5HoAWEPTY="
+ },
+ "gb-lon-wg-002": {
+  "endpoint": "141.98.252.68:51820",
+  "publicKey": "J57ba81Q8bigy9RXBXvl0DgABTrbl81nb37GuX50gnY="
+ },
+ "gb-lon-wg-003": {
+  "endpoint": "185.195.232.66:51820",
+  "publicKey": "VZwE8hrpNzg6SMwn9LtEqonXzSWd5dkFk62PrNWFW3Y="
+ },
+ "gb-lon-wg-004": {
+  "endpoint": "185.195.232.67:51820",
+  "publicKey": "PLpO9ikFX1garSFaeUpo7XVSMrILrTB8D9ZwQt6Zgwk="
+ },
+ "gb-lon-wg-005": {
+  "endpoint": "185.195.232.68:51820",
+  "publicKey": "bG6WulLmMK408n719B8nQJNuTRyRA3Qjm7bsm9d6v2M="
+ },
+ "gb-lon-wg-006": {
+  "endpoint": "185.195.232.69:51820",
+  "publicKey": "INRhM0h4T1hi9j28pcC+vRv47bp7DIsNKtagaFZFSBI="
+ },
+ "gb-lon-wg-007": {
+  "endpoint": "185.195.232.70:51820",
+  "publicKey": "MVqe9e9aDwfFuvEhEn4Wd/zWV3cmiCX9fZMWetz+23A="
+ },
+ "gb-lon-wg-008": {
+  "endpoint": "141.98.252.138:51820",
+  "publicKey": "uHkxYjfx6yzPHSdyqYqSEHsgFNFV8QCSV6aghuQK3AA="
+ },
+ "gb-lon-wg-101": {
+  "endpoint": "45.66.219.3:51820",
+  "publicKey": "c63L5Zl92C7K0j3rsHDeEu6ZzEaG9PkA4sZeFRPhgHo="
+ },
+ "gb-lon-wg-102": {
+  "endpoint": "45.66.219.166:51820",
+  "publicKey": "KT35IIlJExy9SSR1PqjnjE9wZ7HP2y52J5wjjRBUSjo="
+ },
+ "gb-lon-wg-103": {
+  "endpoint": "45.66.219.209:51820",
+  "publicKey": "FmapWWiwyLpMsKf9jG3pgTSM3GD609nQowqEWFtZoAc="
+ },
+ "gb-lon-wg-305": {
+  "endpoint": "146.70.119.2:51820",
+  "publicKey": "QCmRXGF/4sefzm5bdfXEcN/fYQGrb+F6HbOzI/FK4hU="
+ },
+ "gb-lon-wg-306": {
+  "endpoint": "146.70.119.130:51820",
+  "publicKey": "zTM3WRyxGSqh+ZMUBXDynlyOWYkSG/J/eTFb8boDAkw="
+ },
+ "gb-lon-wg-308": {
+  "endpoint": "135.136.58.130:51820",
+  "publicKey": "Piwplz/ROMLZqL/GEeH3//jcMYQ5oatOeWcKZOi0Nyk="
+ },
+ "gb-mnc-wg-001": {
+  "endpoint": "146.70.132.2:51820",
+  "publicKey": "Q2khJLbTSFxmppPGHgq2HdxMQx7CczPZCgVpYZMoNnM="
+ },
+ "gb-mnc-wg-002": {
+  "endpoint": "135.136.22.2:51820",
+  "publicKey": "1yWXDkKtU7NQU1349DS/nvGr0XjQgsZFhRt2P+fVtTg="
+ },
+ "gb-mnc-wg-003": {
+  "endpoint": "135.136.22.130:51820",
+  "publicKey": "3pCAP2xIdWn3O83V9tzuF0W5fmLkhFO+od0VsU3Kiy0="
+ },
+ "gb-mnc-wg-004": {
+  "endpoint": "135.136.21.2:51820",
+  "publicKey": "BvBubnaVVynalBjiHxHxbtBLLMBC+suHZdonTpBT4zg="
+ },
+ "gb-mnc-wg-202": {
+  "endpoint": "167.160.13.127:51820",
+  "publicKey": "OpQgffPufxbHQUbItRoezS2V+yAEBKZ10jfU82YIByI="
+ },
+ "gr-ath-wg-101": {
+  "endpoint": "149.102.246.2:51820",
+  "publicKey": "li+thkAD7s6IZDgUoiKw4YSjM/U1q203PuthMzIJIU0="
+ },
+ "gr-ath-wg-102": {
+  "endpoint": "149.102.246.15:51820",
+  "publicKey": "OL0gbjlNt1s26CDQjRP9wgMZbgYff7/xyUI8ypOn01s="
+ },
+ "hk-hkg-wg-201": {
+  "endpoint": "103.125.233.18:51820",
+  "publicKey": "Oxh13dmwY6nNUa5rVHr7sLiFOj0fjzsaAUAUV87/nGs="
+ },
+ "hk-hkg-wg-203": {
+  "endpoint": "103.125.233.33:51820",
+  "publicKey": "e3vqR6xVRps5ZlkL3/i6bHlrjeM/kNz+pWfSJ00UMQs="
+ },
+ "hk-hkg-wg-301": {
+  "endpoint": "146.70.224.2:51820",
+  "publicKey": "qbvU06SBHXnqMnpb49rnE0yC4AOWQcWl2bEScu18dh8="
+ },
+ "hk-hkg-wg-302": {
+  "endpoint": "146.70.224.66:51820",
+  "publicKey": "7FADgmd9KyAVs3eFJE/ob9tV3E6m/klONEEIOfCoPTU="
+ },
+ "hk-hkg-wg-303": {
+  "endpoint": "146.70.224.196:51820",
+  "publicKey": "RtTENHB7VBUiowxtdAzopcb2Fvd+OFneN73k13oPUEo="
+ },
+ "hr-zag-wg-001": {
+  "endpoint": "154.47.29.2:51820",
+  "publicKey": "PJvsgLogdAgZiVSxwTDyk9ri02mLZGuElklHShIjDGM="
+ },
+ "hr-zag-wg-002": {
+  "endpoint": "154.47.29.15:51820",
+  "publicKey": "V0iDOyLSj870sjGGenDvAWqJudlPKDc212cQN85snEo="
+ },
+ "hu-bud-wg-101": {
+  "endpoint": "146.70.196.194:51820",
+  "publicKey": "u+h0GmQJ8UBaMTi2BP9Ls6UUszcGC51y6vTmNr/y+AU="
+ },
+ "hu-bud-wg-102": {
+  "endpoint": "146.70.196.130:51820",
+  "publicKey": "iEWLm2F4xV013ZETeZcT1dyUd5O+JnyndHso8RP8txw="
+ },
+ "hu-bud-wg-201": {
+  "endpoint": "79.127.182.130:51820",
+  "publicKey": "RPhw+caiytSurUMQfZhEFlxGK83xcwWMNtXCkpTqJBI="
+ },
+ "hu-bud-wg-202": {
+  "endpoint": "79.127.182.160:51820",
+  "publicKey": "xiC/w18znzSImAuzMYpP5NH+1T912cwZXo8M1V4Ruiw="
+ },
+ "id-jpu-wg-001": {
+  "endpoint": "129.227.46.130:51820",
+  "publicKey": "XYQvOrRqu8j521Hy/8+jGRDLZoSAssOvCectyKz350Y="
+ },
+ "id-jpu-wg-002": {
+  "endpoint": "129.227.46.162:51820",
+  "publicKey": "gWsH1w7lTYbsS+WxsE6w6vtXSAJoHM6PhDX5DFMYM1k="
+ },
+ "ie-dub-wg-101": {
+  "endpoint": "146.70.189.2:51820",
+  "publicKey": "2r0vPpM71ZXpseWXTXw3iwn2sjIHOTpw1V9sp03bLWw="
+ },
+ "ie-dub-wg-102": {
+  "endpoint": "146.70.189.130:51820",
+  "publicKey": "2RSnfqTRb0BL/bPaKGj0OA/qopQaNG1qtzEH2Y8JyjE="
+ },
+ "ie-dub-wg-103": {
+  "endpoint": "130.195.213.130:51820",
+  "publicKey": "/Q7cQuVZo0IYckUncGSzRnQssR1DC5veZWaAnf/yDTI="
+ },
+ "il-tlv-wg-101": {
+  "endpoint": "169.150.227.197:51820",
+  "publicKey": "XOedjVJaT2IrEDJbzvtZeL4hP5uPRHzFxvD1cwVwUFo="
+ },
+ "il-tlv-wg-102": {
+  "endpoint": "169.150.227.210:51820",
+  "publicKey": "UNeML4rXjvOerAstTNf4gG5B+OfjVzjSQrWE6mrswD0="
+ },
+ "il-tlv-wg-103": {
+  "endpoint": "169.150.227.222:51820",
+  "publicKey": "11FJ/NY3jaAw1PSYG9w7bxsMxAzlI+1p8/juh1LJPT0="
+ },
+ "it-mil-wg-001": {
+  "endpoint": "178.249.211.66:51820",
+  "publicKey": "Sa9fFFthvihGMO4cPExJ7ZaWSHNYoXmOqZMvJsaxOVk="
+ },
+ "it-mil-wg-002": {
+  "endpoint": "178.249.211.79:51820",
+  "publicKey": "RJ7e37UEP6hfyLQM/lJ2K5wcZOJQFhm2VhFaBniH1kg="
+ },
+ "it-mil-wg-003": {
+  "endpoint": "178.249.211.92:51820",
+  "publicKey": "WOyki5Gzoez07X7D3jAhG68hpoiYIWAx1yypVbkQaVY="
+ },
+ "it-mil-wg-201": {
+  "endpoint": "146.70.225.2:51820",
+  "publicKey": "JAUrudFS+OPJ8QaFeQT9N2bySipgEE0jpQ7f8ww5pmY="
+ },
+ "it-mil-wg-202": {
+  "endpoint": "146.70.225.130:51820",
+  "publicKey": "O0KuklK9aUdxTm4B2D1BU2ntKKLwBWAL5MTgJvYSU3Q="
+ },
+ "it-mil-wg-203": {
+  "endpoint": "135.136.125.2:51820",
+  "publicKey": "NnGPBOc4YhwU0s9RAMrwVKFSqIBZUkgKqpX+oPlOo3s="
+ },
+ "it-pmo-wg-001": {
+  "endpoint": "149.22.91.66:51820",
+  "publicKey": "cE6s9wV8jfAa84sgXWJ5C4d769m5Ki/XA3rxPdMWhVw="
+ },
+ "it-pmo-wg-002": {
+  "endpoint": "149.22.91.79:51820",
+  "publicKey": "bGtOejMzRDKzFR1gNBAi185dkr/5RtN+QiC8EVl4kU4="
+ },
+ "jp-osa-wg-101": {
+  "endpoint": "194.127.166.2:51820",
+  "publicKey": "qdFG9butVjZdtGFeQHuNftvf6ZmISf2J+v167rcPDU4="
+ },
+ "jp-osa-wg-102": {
+  "endpoint": "194.127.166.81:51820",
+  "publicKey": "4Gl6OMUtsLEDIrg23j/COdpKsCi7W9tzM4zvBPXOy18="
+ },
+ "jp-osa-wg-103": {
+  "endpoint": "194.127.166.161:51820",
+  "publicKey": "B4LgHDQA8GQtqer7jAEjVDiTBLTBYk6vdOY/sM8DbGI="
+ },
+ "jp-tyo-wg-002": {
+  "endpoint": "138.199.21.226:51820",
+  "publicKey": "zdlqydCbeR7sG1y5L8sS65X1oOtRKvfVbAuFgqEGhi4="
+ },
+ "jp-tyo-wg-101": {
+  "endpoint": "185.254.75.2:51820",
+  "publicKey": "6z28fUbtoFJxrJakAUgKEvv/NJ9fc7O79FsdE1tsMgY="
+ },
+ "jp-tyo-wg-102": {
+  "endpoint": "194.36.25.2:51820",
+  "publicKey": "UGrwd9w3jg8dmz00gtbF8PtPDdjZ0SWFBKCXb5du2h8="
+ },
+ "jp-tyo-wg-201": {
+  "endpoint": "146.70.201.2:51820",
+  "publicKey": "5YlME8hOnWqvZ7iSampvPW5bG/dJ+PYpaBFV5kfp9UA="
+ },
+ "jp-tyo-wg-202": {
+  "endpoint": "146.70.201.130:51820",
+  "publicKey": "3NykAEXAdeaT0qFstBkJorW3PDsBRUHHbBUc6YoIzAs="
+ },
+ "jp-tyo-wg-203": {
+  "endpoint": "135.136.55.2:51820",
+  "publicKey": "nkNCONMj0uw6/PV/t8R1TX7q2+DKNSDIUCnxvc0fWjs="
+ },
+ "mx-qro-wg-001": {
+  "endpoint": "149.88.22.129:51820",
+  "publicKey": "yxyntWsANEwxeR0pOPNAcfWY7zEVICZe9G+GxortzEY="
+ },
+ "mx-qro-wg-002": {
+  "endpoint": "149.88.22.142:51820",
+  "publicKey": "kGkalo3qvm8MynKdzwW7CGBYXkqRwGhHfYVssgKOWnU="
+ },
+ "mx-qro-wg-003": {
+  "endpoint": "149.88.22.155:51820",
+  "publicKey": "hRamkTwXw0usPFDorPl2vf1qP8chczEBcqeV5bA1QDA="
+ },
+ "mx-qro-wg-004": {
+  "endpoint": "149.88.22.168:51820",
+  "publicKey": "Q3yqhnYHK/bFjrd6yqti8gSV1gzOwvnl5N5tXuUxMyk="
+ },
+ "my-kul-wg-001": {
+  "endpoint": "98.98.47.130:51820",
+  "publicKey": "RnwTFcAl6z4UfXio9ApLqlOjBcYvD0gWG0htl6fiCl4="
+ },
+ "my-kul-wg-002": {
+  "endpoint": "162.128.129.98:51820",
+  "publicKey": "BVh+R5uifa9kn6fDNozd1OrnlGlV8qTr/IUIg0PDGl0="
+ },
+ "ng-los-wg-001": {
+  "endpoint": "79.127.149.130:51820",
+  "publicKey": "nlpbIResE9vYypA9M/tKvfbUamsmCSawTqmq0cbVJjw="
+ },
+ "ng-los-wg-002": {
+  "endpoint": "79.127.149.159:51820",
+  "publicKey": "Hel+ma9otIsWedjgK6Dp51t/WmUys+Q/hUqpvN7qBXg="
+ },
+ "nl-ams-wg-004": {
+  "endpoint": "193.32.249.69:51820",
+  "publicKey": "hnRyse6QxPPcZOoSwRsHUtK1W+APWXnIoaDTmH6JsHQ="
+ },
+ "nl-ams-wg-005": {
+  "endpoint": "193.32.249.70:51820",
+  "publicKey": "33BoONMGCm2vknq2eq72eozRsHmHQY6ZHEEZ4851TkY="
+ },
+ "nl-ams-wg-006": {
+  "endpoint": "185.65.134.86:51820",
+  "publicKey": "xpZ3ZDEukbqKQvdHwaqKMUhsYhcYD3uLPUh1ACsVr1s="
+ },
+ "nl-ams-wg-007": {
+  "endpoint": "185.65.134.76:51820",
+  "publicKey": "Os/BwxAIWehlypQ8QjrKVEK5PhY84b413+U3YWZJYXQ="
+ },
+ "nl-ams-wg-008": {
+  "endpoint": "193.32.249.73:51820",
+  "publicKey": "hf+klJbIyUoGUaFHgac9W+yriwb9uvSnafDfnmEW9Hc="
+ },
+ "nl-ams-wg-201": {
+  "endpoint": "169.150.196.2:51820",
+  "publicKey": "vt+yTcpxWvH8qiSncd1wSPV/78vt2aE2BBU8ZbG7x1Q="
+ },
+ "nl-ams-wg-202": {
+  "endpoint": "169.150.196.15:51820",
+  "publicKey": "BChJDLOwZu9Q1oH0UcrxcHP6xxHhyRbjrBUsE0e07Vk="
+ },
+ "nl-ams-wg-203": {
+  "endpoint": "169.150.196.28:51820",
+  "publicKey": "M5z8TKjJYpIJ3FXoXy7k58IUaoVro2tWMKSgC5WIqR8="
+ },
+ "nl-ams-wg-301": {
+  "endpoint": "185.184.222.3:51820",
+  "publicKey": "bcCnX0Rtwat5a02t80k0aVJU5Q3z48dwuePiSXQ1kEY="
+ },
+ "nl-ams-wg-302": {
+  "endpoint": "185.184.222.166:51820",
+  "publicKey": "P40jSYOl1qrMXtRBszMp5W7bHZMDM7zyxysqJcUGxWw="
+ },
+ "nl-ams-wg-303": {
+  "endpoint": "185.184.222.209:51820",
+  "publicKey": "Ax99pLRK5ixjeBz50E2qB8aWRrj5mw0QEdS6ZThiA3o="
+ },
+ "nl-ams-wg-401": {
+  "endpoint": "136.176.239.3:51820",
+  "publicKey": "t+qzqRVSYLI95L9hikWVDGzty1K/9ZWhm7qYVHwWZmI="
+ },
+ "nl-ams-wg-402": {
+  "endpoint": "136.176.239.126:51820",
+  "publicKey": "7rNYKJj2iQ0K7j6ZdYHY4Gy/8bjRpgN/TG4N16nZExA="
+ },
+ "no-osl-wg-001": {
+  "endpoint": "176.125.235.71:51820",
+  "publicKey": "jOUZjMq2PWHDzQxu3jPXktYB7EKeFwBzGZx56cTXXQg="
+ },
+ "no-osl-wg-002": {
+  "endpoint": "176.125.235.72:51820",
+  "publicKey": "IhhpKphSFWpwja1P4HBctZ367G3Q53EgdeFGZro29Tc="
+ },
+ "no-osl-wg-003": {
+  "endpoint": "176.125.235.73:51820",
+  "publicKey": "zOBWmQ3BEOZKsYKbj4dC2hQjxCbr3eKa6wGWyEDYbC4="
+ },
+ "no-osl-wg-101": {
+  "endpoint": "141.98.253.5:51820",
+  "publicKey": "QXR6DwdWn2urvyVNt5pFulLuhkyeuTp2STwGgEQ6Ehw="
+ },
+ "no-osl-wg-102": {
+  "endpoint": "141.98.253.85:51820",
+  "publicKey": "MlS7Fep/Lx6d0j2c+ZWPWECAC+OpGVRq/NV4AWvw+C8="
+ },
+ "no-osl-wg-103": {
+  "endpoint": "141.98.253.165:51820",
+  "publicKey": "7aoQqj/A9rVeZmuT6kCRPuQ4Pf0yy2T2RlTo7P8LYGE="
+ },
+ "no-svg-wg-001": {
+  "endpoint": "194.127.199.2:51820",
+  "publicKey": "kduYoE/b1mA2Pjszx1CzE4Lktsdc2zsUU8Relul2m2U="
+ },
+ "no-svg-wg-002": {
+  "endpoint": "194.127.199.31:51820",
+  "publicKey": "U9fbFesIIr2HotWdkfMpKyOEPk+RYtE2oYn3KoLmkj4="
+ },
+ "no-svg-wg-003": {
+  "endpoint": "194.127.199.62:51820",
+  "publicKey": "btc4mh3n9jVCW6yikw3cOPct0x3B5cDK+kKnvgCV0S0="
+ },
+ "no-svg-wg-004": {
+  "endpoint": "194.127.199.93:51820",
+  "publicKey": "Fu98PLCZw/FTcQqyTy0vzaepkfxuSLAah7wnafGVO1g="
+ },
+ "nz-akl-wg-301": {
+  "endpoint": "103.75.11.50:51820",
+  "publicKey": "BOEOP01bcND1a0zvmOxRHPB/ObgjgPIzBJE5wbm7B0M="
+ },
+ "nz-akl-wg-302": {
+  "endpoint": "103.75.11.66:51820",
+  "publicKey": "80WGWgFP9q3eU16MuLJISB1fzAu2LM2heschmokVSVU="
+ },
+ "nz-akl-wg-303": {
+  "endpoint": "103.75.11.98:51820",
+  "publicKey": "1G7/wskBBlY77PXMV3sSAv4eCm5IPjxx99Wlfs58QSI="
+ },
+ "pe-lim-wg-001": {
+  "endpoint": "95.173.223.130:51820",
+  "publicKey": "S4j4wshSstg9Au6ewFWr9vsZ8giovGPpKbKehXN8Nwc="
+ },
+ "pe-lim-wg-002": {
+  "endpoint": "95.173.223.159:51820",
+  "publicKey": "y7LsVrzYjeMLlTZmVUuuDkFvJp0kONC6+w+wP0gUIyo="
+ },
+ "ph-mnl-wg-001": {
+  "endpoint": "129.227.118.162:51820",
+  "publicKey": "hORxMf/YMmN2/8VWOnTCdgGzGfEyXUEQQ5EBfoCyFDM="
+ },
+ "ph-mnl-wg-002": {
+  "endpoint": "156.59.127.194:51820",
+  "publicKey": "TfNj4SJuIZzaXSxulpNzreDZXcX6GJJj+UYpqA2XMVE="
+ },
+ "pl-waw-wg-001": {
+  "endpoint": "92.118.189.2:51820",
+  "publicKey": "kNDh9p0FzX3cYEhicdvXz3xF3DDy6umLy3kzc+3uCzk="
+ },
+ "pl-waw-wg-002": {
+  "endpoint": "92.118.191.2:51820",
+  "publicKey": "lRZPck+yhHUczfxNrD9T8yTLKNogFSshxdm+LWEZnQY="
+ },
+ "pl-waw-wg-003": {
+  "endpoint": "45.136.184.3:51820",
+  "publicKey": "rUGv1LP+3urOIqbs65jW8N5TX/rTlDsUs2xr9rix5j0="
+ },
+ "pl-waw-wg-101": {
+  "endpoint": "45.134.212.66:51820",
+  "publicKey": "fO4beJGkKZxosCZz1qunktieuPyzPnEVKVQNhzanjnA="
+ },
+ "pl-waw-wg-102": {
+  "endpoint": "45.134.212.79:51820",
+  "publicKey": "nJEWae9GebEY7yJONXQ1j4gbURV4QULjx388woAlbDs="
+ },
+ "pl-waw-wg-103": {
+  "endpoint": "45.134.212.92:51820",
+  "publicKey": "07eUtSNhiJ9dQXBmUqFODj0OqhmbKQGbRikIq9f90jM="
+ },
+ "pl-waw-wg-201": {
+  "endpoint": "45.128.38.226:51820",
+  "publicKey": "XwFAczY5LdogFwE9soDecXWqywSCDGuRyJhr/0psI00="
+ },
+ "pl-waw-wg-202": {
+  "endpoint": "146.70.144.34:51820",
+  "publicKey": "nyfOkamv1ryTS62lsmyU96cqI0dtqek84DhyxWgAQGY="
+ },
+ "pt-lis-wg-201": {
+  "endpoint": "149.88.20.206:51820",
+  "publicKey": "JCAe7D/owe11Ii2rhpIKhGZvP/V1P1cVZwZAjpSRqmc="
+ },
+ "pt-lis-wg-202": {
+  "endpoint": "149.88.20.193:51820",
+  "publicKey": "5P4CQYQeSozk/3KQZh/kl7tUMFGgRB60Ttx6x2nh+F8="
+ },
+ "pt-lis-wg-301": {
+  "endpoint": "136.176.236.3:51820",
+  "publicKey": "A2+7EIVBsq1jZlnx0AWb8xkoaTkkn8LRFwAl3Qb/xTc="
+ },
+ "pt-lis-wg-302": {
+  "endpoint": "136.176.236.126:51820",
+  "publicKey": "4V8TnXninUL+vjZqXKUIFnBPOhjFEicdVHa5ZMZhSzc="
+ },
+ "ro-buh-wg-011": {
+  "endpoint": "37.120.246.130:51820",
+  "publicKey": "GXMzYnE3HXLneV+gZVFFN5W4lKFfVrGUBoPxjHv0ZD4="
+ },
+ "ro-buh-wg-012": {
+  "endpoint": "135.136.63.2:51820",
+  "publicKey": "kNbrS8vyscFk3mKMambSi5BZXIFu/4ZZzGNn+rK/3RE="
+ },
+ "ro-buh-wg-013": {
+  "endpoint": "135.136.63.130:51820",
+  "publicKey": "Yz2+M0v1najjyIx2/gwaZZdnVAtK9CDVDON4544IDC8="
+ },
+ "rs-beg-wg-101": {
+  "endpoint": "146.70.193.2:51820",
+  "publicKey": "Orrce1127WpljZa+xKbF21zJkJ9wM1M3VJ5GJ/UsIDU="
+ },
+ "rs-beg-wg-102": {
+  "endpoint": "146.70.193.130:51820",
+  "publicKey": "BJui1IV+a/KKCmwveV3y1o8Ay+Wkt36Nnjhek1f5hRA="
+ },
+ "se-got-wg-001": {
+  "endpoint": "185.213.154.66:51820",
+  "publicKey": "5JMPeO7gXIbR5CnUa/NPNK4L5GqUnreF0/Bozai4pl4="
+ },
+ "se-got-wg-002": {
+  "endpoint": "185.213.154.67:51820",
+  "publicKey": "AtvE5KdPeQtOcE2QyXaPt9eQoBV3GBxzimQ2FIuGQ2U="
+ },
+ "se-got-wg-003": {
+  "endpoint": "185.213.154.68:51820",
+  "publicKey": "BLNHNoGO88LjV/wDBa7CUUwUzPq/fO2UwcGLy56hKy4="
+ },
+ "se-got-wg-004": {
+  "endpoint": "185.213.154.69:51820",
+  "publicKey": "veGD6/aEY6sMfN3Ls7YWPmNgu3AheO7nQqsFT47YSws="
+ },
+ "se-got-wg-005": {
+  "endpoint": "185.209.199.2:51820",
+  "publicKey": "x4h55uXoIIKUqKjjm6PzNiZlzLjxjuAIKzvgU9UjOGw="
+ },
+ "se-got-wg-007": {
+  "endpoint": "185.209.199.12:51820",
+  "publicKey": "ywfkKYdoVAnjsSYW145ACtrw3DV8xTzFS1hlIO7QRD4="
+ },
+ "se-got-wg-101": {
+  "endpoint": "185.213.154.70:51820",
+  "publicKey": "B8UVAeNkAW4NiGHd1lpl933Drh4y7pMqpXJpH0SrGjQ="
+ },
+ "se-mma-wg-001": {
+  "endpoint": "193.138.218.220:51820",
+  "publicKey": "Qn1QaXYTJJSmJSMw18CGdnFiVM0/Gj/15OdkxbXCSG0="
+ },
+ "se-mma-wg-002": {
+  "endpoint": "193.138.218.80:51820",
+  "publicKey": "5y66WShsFXqM5K7/4CPEGCWfk7PQyNhVBT2ILjbGm2I="
+ },
+ "se-mma-wg-004": {
+  "endpoint": "193.138.218.130:51820",
+  "publicKey": "m4jnogFbACz7LByjo++8z5+1WV0BuR1T7E1OWA+n8h0="
+ },
+ "se-mma-wg-011": {
+  "endpoint": "141.98.255.94:51820",
+  "publicKey": "vclzw8ytARhkEqw4cLUJPC3REvMZqWsO+7TYD/U2UVk="
+ },
+ "se-mma-wg-012": {
+  "endpoint": "141.98.255.97:51820",
+  "publicKey": "aPcHJj3I1oISU8cwLz2Uyq4ctUOXdTpuS96aW89snUs="
+ },
+ "se-mma-wg-102": {
+  "endpoint": "45.83.220.69:51820",
+  "publicKey": "cwglRdgLQ4gMG36TIYlc5OIemLNrYs4UM1KTc8mnzxk="
+ },
+ "se-mma-wg-103": {
+  "endpoint": "45.83.220.70:51820",
+  "publicKey": "XscA5gebj51nmhAr6o+aUCnMHWGjbS1Gvvd0tuLRiFE="
+ },
+ "se-mma-wg-111": {
+  "endpoint": "45.129.59.19:51820",
+  "publicKey": "vi0PPk0ZCDvDMCSQD0mctmPFFH7NiawLxJquyPIGwAY="
+ },
+ "se-mma-wg-112": {
+  "endpoint": "45.129.59.129:51820",
+  "publicKey": "bysuFAwy+jwl5IePhY06/j7ByWDsAtU5pKPo44k4qEY="
+ },
+ "se-sto-wg-001": {
+  "endpoint": "185.195.233.76:51820",
+  "publicKey": "MkP/Jytkg51/Y/EostONjIN6YaFRpsAYiNKMX27/CAY="
+ },
+ "se-sto-wg-002": {
+  "endpoint": "185.65.135.67:51820",
+  "publicKey": "q2ZZPfumPaRVl4DJfzNdQF/GHfe6BYAzQ2GZZHb6rmI="
+ },
+ "se-sto-wg-003": {
+  "endpoint": "185.65.135.68:51820",
+  "publicKey": "qZbwfoY4LHhDPzUROFbG+LqOjB0+Odwjg/Nv3kGolWc="
+ },
+ "se-sto-wg-008": {
+  "endpoint": "185.65.135.71:51820",
+  "publicKey": "4nOXEaCDYBV//nsVXk7MrnHpxLV9MbGjt+IGQY//p3k="
+ },
+ "se-sto-wg-009": {
+  "endpoint": "185.195.233.69:51820",
+  "publicKey": "t1XlQD7rER0JUPrmh3R5IpxjUP9YOqodJAwfRorNxl4="
+ },
+ "se-sto-wg-010": {
+  "endpoint": "185.195.233.70:51820",
+  "publicKey": "pWhNidLbYca9j66c7iw/3kgtU+UyFRIgc75xy8riqzg="
+ },
+ "se-sto-wg-011": {
+  "endpoint": "185.195.233.71:51820",
+  "publicKey": "GqKpm8VwKJQLQEQ0PXbkRueY9hDqiMibr+EpW3n9syk="
+ },
+ "se-sto-wg-201": {
+  "endpoint": "89.37.63.10:51820",
+  "publicKey": "V5RUvv8xp3xYc9b/KoGjTL6EUEb2mTv+8egxuEvUAnc="
+ },
+ "se-sto-wg-202": {
+  "endpoint": "89.37.63.66:51820",
+  "publicKey": "S4fVJ6wjUxrRQsDZwWvKVLtcNBJgoSshkqy3wXWG0UM="
+ },
+ "se-sto-wg-203": {
+  "endpoint": "89.37.63.129:51820",
+  "publicKey": "mkBf9JhtMPHS3w0FfJOwSS5kfmUQ0RGSLXBdxUNlzTs="
+ },
+ "se-sto-wg-204": {
+  "endpoint": "89.37.63.190:51820",
+  "publicKey": "cPhM7ShRWQmKiJtD9Wd1vDh0GwIlaMvFb/WPrP58FH8="
+ },
+ "se-sto-wg-205": {
+  "endpoint": "170.62.100.10:51820",
+  "publicKey": "9V4G5BERZI4xHudcIf5wdDG77XZSY08lVEiXrAGXuEE="
+ },
+ "se-sto-wg-207": {
+  "endpoint": "170.62.100.129:51820",
+  "publicKey": "OatHF/w6fOg8w2415s8zPSXw6LtcYOm+90pqyJ5ZsVY="
+ },
+ "se-sto-wg-208": {
+  "endpoint": "170.62.100.170:51820",
+  "publicKey": "HozGhf1OfjFEASBzjmktB9AKkIgbC+OhSabZKwT6EHc="
+ },
+ "se-sto-wg-209": {
+  "endpoint": "170.62.100.211:51820",
+  "publicKey": "r3360zyxOKxUthx90sfRkLZBt1Q5alk45/H9Dkq5kFM="
+ },
+ "sg-sin-wg-001": {
+  "endpoint": "138.199.60.2:51820",
+  "publicKey": "sFHv/qzG7b6ds5pow+oAR3G5Wqp9eFbBD3BmEGBuUWU="
+ },
+ "sg-sin-wg-002": {
+  "endpoint": "138.199.60.15:51820",
+  "publicKey": "WM5I4IFwQcVysM4fF4NXZtQXNrSkqVWkQxNPPygOiF0="
+ },
+ "sg-sin-wg-003": {
+  "endpoint": "138.199.60.28:51820",
+  "publicKey": "3HtGdhEXUPKQIDRW49wCUoTK2ZXfq+QfzjfYoldNchg="
+ },
+ "sg-sin-wg-101": {
+  "endpoint": "146.70.199.2:51820",
+  "publicKey": "uR9bFQXY8nlBgYGTGAhHFPILocYJ5F0+YOhZMb7i6mI="
+ },
+ "sg-sin-wg-102": {
+  "endpoint": "146.70.199.130:51820",
+  "publicKey": "uxHoFo9rroja6doGDTDln5u5MLxnkKxDdu/vyLVrqD8="
+ },
+ "sg-sin-wg-103": {
+  "endpoint": "135.136.98.130:51820",
+  "publicKey": "1YAc0lZSoqkzsO301Gmtnf43XwLWzchR8EcT5yGv9Qg="
+ },
+ "si-lju-wg-001": {
+  "endpoint": "134.49.89.3:51820",
+  "publicKey": "SPq+EL46vmp4yF4Mgn1NsC127t/wXWYJaCf4JxaPpG8="
+ },
+ "si-lju-wg-002": {
+  "endpoint": "134.49.89.126:51820",
+  "publicKey": "HkPoWKRG/KV2C8afaaah9Jl5lYuvJo1loCaFadKDZVU="
+ },
+ "sk-bts-wg-001": {
+  "endpoint": "138.199.34.129:51820",
+  "publicKey": "QEVIaIycN8p5twXCuZeQTEj9utozakw/MU8H6+/whls="
+ },
+ "sk-bts-wg-002": {
+  "endpoint": "138.199.34.143:51820",
+  "publicKey": "JeEuObwimNmoVtPn4kpMI1y1UM+IChGVBLtmP3CNNVQ="
+ },
+ "th-bkk-wg-001": {
+  "endpoint": "156.59.50.194:51820",
+  "publicKey": "zX6pm3TVJe7rjQ9GrFH1IY29vw/PJL6LGh3/ALxEyx4="
+ },
+ "th-bkk-wg-002": {
+  "endpoint": "156.59.50.226:51820",
+  "publicKey": "L8CCv3NWDaMyUh4dxO44LSy07ETWCcWBeeGFyQZIlyo="
+ },
+ "tr-ist-wg-001": {
+  "endpoint": "149.102.229.129:51820",
+  "publicKey": "jPhK/ziQfJ1Z5GCPj+qR3A7YV2mIQSQtEPCRuG7TUW8="
+ },
+ "tr-ist-wg-002": {
+  "endpoint": "149.102.229.158:51820",
+  "publicKey": "TDHn9OvFYoHh9nwlYG7OCpPRvCjfODUOksSQPzhguTg="
+ },
+ "ua-iev-wg-001": {
+  "endpoint": "149.102.240.79:51820",
+  "publicKey": "PO2o3ewguPP24wLy8bbDqx1xuAnTOIVzdzVGVT0d8kU="
+ },
+ "ua-iev-wg-002": {
+  "endpoint": "149.102.240.66:51820",
+  "publicKey": "HUj/J8Rxx7QVGh3kJsFgPZoqtm2BQIX03vKJSIyTOSo="
+ },
+ "us-atl-wg-001": {
+  "endpoint": "45.134.140.130:51820",
+  "publicKey": "nvyBkaEXHwyPBAm8spGB0TFzf2W5wPAl8EEuJ0t+bzs="
+ },
+ "us-atl-wg-002": {
+  "endpoint": "45.134.140.143:51820",
+  "publicKey": "ECeGYeh8CfPJO3v56ucCDdl+PlKcj2bBszUGkT+hVWQ="
+ },
+ "us-atl-wg-401": {
+  "endpoint": "23.234.108.3:51820",
+  "publicKey": "49LoowbQpQfc/Yw+1DZ0A/Gien3wRnxwJzvo7Gz8Zhw="
+ },
+ "us-atl-wg-402": {
+  "endpoint": "23.234.108.127:51820",
+  "publicKey": "9CYtFK8cSKxzEiFYpiCuKgYnjMO5Jqri2iFiG2lDUlM="
+ },
+ "us-atl-wg-403": {
+  "endpoint": "23.234.109.3:51820",
+  "publicKey": "a64LFZfr0htAq1mk5EvVPmQPi52oboISpVUHaYKGE1E="
+ },
+ "us-atl-wg-404": {
+  "endpoint": "23.234.109.127:51820",
+  "publicKey": "kYm0GM0/fD37iCZM3+60vAxRV1w/PUW+WQkYV14QZFo="
+ },
+ "us-atl-wg-405": {
+  "endpoint": "23.234.110.3:51820",
+  "publicKey": "643HR3VhN/WVydahUwuKL/e8jT8UNDHduBfDPMF/2E8="
+ },
+ "us-atl-wg-406": {
+  "endpoint": "23.234.110.127:51820",
+  "publicKey": "spmw1nZv6lgKC/T1KMSuLKyAfCifmrxCdXvVPNhQFCY="
+ },
+ "us-atl-wg-407": {
+  "endpoint": "23.234.111.3:51820",
+  "publicKey": "e2UcVruvaIHcCXYjaHe6alKbZW/Qc9lbYzYh1AckWEU="
+ },
+ "us-atl-wg-408": {
+  "endpoint": "23.234.111.127:51820",
+  "publicKey": "x3sKDqtdNIUhOjCiZCzMSZmoMps20J0JloSQMebYK2o="
+ },
+ "us-bos-wg-001": {
+  "endpoint": "173.209.5.3:51820",
+  "publicKey": "CsysTnZ0HvyYRjsKMPx60JIgy777JhD0h9WpbHbV83o="
+ },
+ "us-bos-wg-002": {
+  "endpoint": "173.209.5.126:51820",
+  "publicKey": "LLkA2XSBvfUeXgLdMKP+OTQeKhtGB03kKskJEwlzAE8="
+ },
+ "us-bos-wg-101": {
+  "endpoint": "149.40.50.98:51820",
+  "publicKey": "oxJ2PIqrQOmS0uiyXvnxT64E1uZnjZDWPbP/+APToAE="
+ },
+ "us-bos-wg-102": {
+  "endpoint": "149.40.50.112:51820",
+  "publicKey": "wcmmadJObux2/62ES+QbIO21BkU7p2I0s6n4WNZZgW0="
+ },
+ "us-chi-wg-101": {
+  "endpoint": "135.136.54.2:51820",
+  "publicKey": "9A86/dLBUSAD6+n7EV25NdW0jDKZNA2kNgHZXlnuxEI="
+ },
+ "us-chi-wg-102": {
+  "endpoint": "135.136.54.130:51820",
+  "publicKey": "QBco9d7PtNGAqZhlowbNAtRyT3/RSlNcsfl020AExRs="
+ },
+ "us-chi-wg-103": {
+  "endpoint": "66.234.159.130:51820",
+  "publicKey": "31OnnQQnUTVWFWnk7FgmI5yYzy+S+ByQ4PpnHI8w8ng="
+ },
+ "us-chi-wg-201": {
+  "endpoint": "87.249.134.1:51820",
+  "publicKey": "+Xx2mJnoJ+JS11Z6g8mp6aUZV7p6DAN9ZTAzPaHakhM="
+ },
+ "us-chi-wg-202": {
+  "endpoint": "87.249.134.14:51820",
+  "publicKey": "rmN4IM0I0gF7V9503/xnQMOLsu9txl8GTqci9dgUO18="
+ },
+ "us-chi-wg-203": {
+  "endpoint": "87.249.134.27:51820",
+  "publicKey": "V0ilKm3bVqt0rmJ80sP0zSVK4m6O3nADi88IQAL5kjw="
+ },
+ "us-chi-wg-301": {
+  "endpoint": "68.235.46.2:51820",
+  "publicKey": "g9Dlad9R9OcM9w1yu3gq9pQWARQBc3Muj4KfeRY1p20="
+ },
+ "us-chi-wg-302": {
+  "endpoint": "68.235.46.33:51820",
+  "publicKey": "rEVQ7I5Ckvg44uLaSg1l085FcQvFHfM01hMfHxyAQz0="
+ },
+ "us-chi-wg-303": {
+  "endpoint": "68.235.46.64:51820",
+  "publicKey": "DfmNHT84TTS6JcJJfZJwT7tZZVgKIKRJU/2AE5sJ6A4="
+ },
+ "us-chi-wg-304": {
+  "endpoint": "68.235.46.95:51820",
+  "publicKey": "Tr2rkoiqX7bERbeLMDw9CLiTaB0dp9/Fov/Ytz3C+xY="
+ },
+ "us-chi-wg-305": {
+  "endpoint": "68.235.46.126:51820",
+  "publicKey": "jx/3CJiJRozty6hUTs40M/Swhfcch0z3yElmS1VKoVg="
+ },
+ "us-chi-wg-306": {
+  "endpoint": "68.235.46.157:51820",
+  "publicKey": "WlEbNkNAx/186YZH/UPE6YWkMyAMxRpMRP+IqWrq+TE="
+ },
+ "us-chi-wg-307": {
+  "endpoint": "68.235.46.188:51820",
+  "publicKey": "U9UAYlVm8nXZjWPrF/vbb1P9oqSRmHo+IfK52yDYpGo="
+ },
+ "us-chi-wg-308": {
+  "endpoint": "68.235.46.209:51820",
+  "publicKey": "gJsL4BfGcf2QOLGY1Std2Mjg6V2t2w7T2FScANlkJ2I="
+ },
+ "us-chi-wg-309": {
+  "endpoint": "173.249.252.2:51820",
+  "publicKey": "HMvcz+L7tNQc6FRMkkRDV7BUPzBH8SW74gN7yarX+hk="
+ },
+ "us-chi-wg-310": {
+  "endpoint": "173.249.252.127:51820",
+  "publicKey": "bJLgTMbt7cx1lKyWzOwW3+Lqc0n6OOXu/iTerXZxawY="
+ },
+ "us-chi-wg-311": {
+  "endpoint": "173.249.253.2:51820",
+  "publicKey": "9oEgVktX3TUJI5XPWnvVHszj1Q44ix6VDN0CqS0eglc="
+ },
+ "us-chi-wg-312": {
+  "endpoint": "173.249.253.127:51820",
+  "publicKey": "XzMA3EWGePHQ6ko5XImi4m3TphQqjq9++A8XPfre/0A="
+ },
+ "us-chi-wg-313": {
+  "endpoint": "173.249.254.2:51820",
+  "publicKey": "/xG21lmyVnh9eSbTP2iYWCM4SIw1QCkKyFKGBkoJlXM="
+ },
+ "us-chi-wg-314": {
+  "endpoint": "173.249.254.127:51820",
+  "publicKey": "2UyKDI5jY9Nlys5aiOUh8piEfF0wFBZsk7WToNQ8HTk="
+ },
+ "us-chi-wg-315": {
+  "endpoint": "173.249.255.2:51820",
+  "publicKey": "q8TC/ILZWlaydPdkJLkL/pWB8qrK0dWkKtZMGqEElh8="
+ },
+ "us-chi-wg-316": {
+  "endpoint": "173.249.255.127:51820",
+  "publicKey": "5oGrphw1JoWMIeJUHytMdOKvyxx5P4l7OyP/uTYDmyg="
+ },
+ "us-dal-wg-001": {
+  "endpoint": "146.70.211.130:51820",
+  "publicKey": "nmGqgFmlm2xx4Ccn+t17fXp7IjTJx6s6w8tjH0rkJyw="
+ },
+ "us-dal-wg-003": {
+  "endpoint": "135.136.101.2:51820",
+  "publicKey": "ctDKi8ZE/8KHJK7N4kC7iFrIDUmt1oJVAqb+r6K8PCc="
+ },
+ "us-dal-wg-401": {
+  "endpoint": "37.19.200.156:51820",
+  "publicKey": "xZsnCxFN7pOvx6YlTbi92copdsY5xgekTCp//VUMyhE="
+ },
+ "us-dal-wg-402": {
+  "endpoint": "37.19.200.143:51820",
+  "publicKey": "sPQEji8BhxuM/Za0Q0/9aWYxyACtQF0qRpzaBLumEzo="
+ },
+ "us-dal-wg-403": {
+  "endpoint": "37.19.200.130:51820",
+  "publicKey": "4s9JIhxC/D02tosXYYcgrD+pHI+C7oTAFsXzVisKjRs="
+ },
+ "us-dal-wg-701": {
+  "endpoint": "23.234.104.2:51820",
+  "publicKey": "pl4AW+ZGaOknJlgTbACqwihOe+A3GC5aALB74RLTFF8="
+ },
+ "us-dal-wg-702": {
+  "endpoint": "23.234.104.127:51820",
+  "publicKey": "UNyJnd4U9T7P+v1/NZzIBPMl83+maIY+J9NWTP0bskc="
+ },
+ "us-dal-wg-703": {
+  "endpoint": "23.234.105.2:51820",
+  "publicKey": "A+PTuYy2zuYfHcKs9VZU7bgXSC0/PNndLuUD6xxgaRQ="
+ },
+ "us-dal-wg-704": {
+  "endpoint": "23.234.105.127:51820",
+  "publicKey": "DlDMRNqq5oppRQaCWz8XKAccxtjCW2jSjBWGdY77BQw="
+ },
+ "us-dal-wg-705": {
+  "endpoint": "23.234.106.2:51820",
+  "publicKey": "vaI2uM3xjXYxvtWMkAwRwuWMI/vlJNxsfwTAILvUNHM="
+ },
+ "us-dal-wg-706": {
+  "endpoint": "23.234.106.127:51820",
+  "publicKey": "vO4TIJsyvNnSH+m9iwoM1BLJokFa80YsCpMjnC8FMzc="
+ },
+ "us-dal-wg-707": {
+  "endpoint": "23.234.107.2:51820",
+  "publicKey": "MnFc+hUAUSIID/PykPuUPoYlMbRBbFkGK1nIlHSeJEs="
+ },
+ "us-dal-wg-708": {
+  "endpoint": "23.234.107.127:51820",
+  "publicKey": "I8b0Y+odQGMzuMQi+P2fbZF+FiR3rmyZsAc1SIGzNUo="
+ },
+ "us-den-wg-101": {
+  "endpoint": "37.19.210.1:51820",
+  "publicKey": "74U+9EQrMwVOafgXuSp8eaKG0+p4zjSsDe3J7+ojhx0="
+ },
+ "us-den-wg-102": {
+  "endpoint": "37.19.210.14:51820",
+  "publicKey": "T44stCRbQXFCBCcpdDbZPlNHp2eZEi91ooyk0JDC21E="
+ },
+ "us-den-wg-103": {
+  "endpoint": "37.19.210.27:51820",
+  "publicKey": "Az+PGHQ0xFElmRBv+PKZuRnEzKPrPtUpRD3vpxb4si4="
+ },
+ "us-den-wg-201": {
+  "endpoint": "23.234.68.2:51820",
+  "publicKey": "MsF1hhYtyCsvPt4B8f48biVcVYd692STflhcbKwTGAw="
+ },
+ "us-den-wg-202": {
+  "endpoint": "23.234.68.127:51820",
+  "publicKey": "YP20qT+/cY/sbBhlXo6fWZlfVhRU+emQlZ1am+vUNnw="
+ },
+ "us-den-wg-203": {
+  "endpoint": "23.234.69.2:51820",
+  "publicKey": "D8TSWEfmRIm1qMS0RgO8uireFMMZCMi+XxhIJ2jPBEU="
+ },
+ "us-den-wg-204": {
+  "endpoint": "23.234.69.127:51820",
+  "publicKey": "DZcEpwNSf+6BoDcHknHBVPwAA0ZJjz7DgQ+llATpAzg="
+ },
+ "us-den-wg-205": {
+  "endpoint": "23.234.70.2:51820",
+  "publicKey": "0LQQJLKBZD0Wf0s0nwFfyMW0MMEKoxNPZ14ZbxkogiY="
+ },
+ "us-den-wg-206": {
+  "endpoint": "23.234.70.127:51820",
+  "publicKey": "Y4waCBM7GE9iOT+xl9PcZ2mNKGiawEOBv8UkH84CaAo="
+ },
+ "us-den-wg-207": {
+  "endpoint": "23.234.71.2:51820",
+  "publicKey": "nUnmeY34CDLjW4Q3TAbJQ168jVXmkY4MVAp28rmpzEc="
+ },
+ "us-den-wg-208": {
+  "endpoint": "23.234.71.127:51820",
+  "publicKey": "Fo6J7nLUeSnNPenB1NiPoivVod3m4fN4OE5yjafxYXY="
+ },
+ "us-det-wg-001": {
+  "endpoint": "147.90.111.3:51820",
+  "publicKey": "+USmlxhnLmlNkDnBbu+rXwjUwa383e0ilYEqPkEkNHA="
+ },
+ "us-det-wg-002": {
+  "endpoint": "147.90.111.126:51820",
+  "publicKey": "cYqP1UqhOYuaj47e4jAbgL55h52L+ALjtML26OtBvFU="
+ },
+ "us-hou-wg-001": {
+  "endpoint": "37.19.221.130:51820",
+  "publicKey": "NKscQ4mm24nsYWfpL85Cve+BKIExR0JaysldUtVSlzg="
+ },
+ "us-hou-wg-002": {
+  "endpoint": "37.19.221.143:51820",
+  "publicKey": "tzSfoiq9ZbCcE5I0Xz9kCrsWksDn0wgvaz9TiHYTmnU="
+ },
+ "us-hou-wg-003": {
+  "endpoint": "37.19.221.156:51820",
+  "publicKey": "fNSu30TCgbADxNKACx+5qWY6XGJOga4COmTZZE0k0R4="
+ },
+ "us-hou-wg-004": {
+  "endpoint": "37.19.221.169:51820",
+  "publicKey": "NkZMYUEcHykPkAFdm3dE8l2U9P2mt58Dw6j6BWhzaCc="
+ },
+ "us-lax-wg-002": {
+  "endpoint": "23.234.72.127:51820",
+  "publicKey": "sgcr0zSYzfspx4lD38bl3Nb9X7gtJiFLAVE2rqaDjxE="
+ },
+ "us-lax-wg-003": {
+  "endpoint": "23.234.73.2:51820",
+  "publicKey": "kZkubkNYgzXKAWuF70RA/XGhOxorA4C3Ph3v4t+LThM="
+ },
+ "us-lax-wg-004": {
+  "endpoint": "23.234.73.127:51820",
+  "publicKey": "5E2RphAlOuRZjhDLr5ZfRscrWJST3IkMsxEtbrJsEno="
+ },
+ "us-lax-wg-005": {
+  "endpoint": "23.234.74.2:51820",
+  "publicKey": "U3GkeSnBuP8WmQ90Nw99Q6+lrTbgIsCD2VLpVOkRQhI="
+ },
+ "us-lax-wg-006": {
+  "endpoint": "23.234.74.127:51820",
+  "publicKey": "I8vdSZuJhYHhbidl21oXgiNtnHla9gjgZdm8G5UNKGU="
+ },
+ "us-lax-wg-007": {
+  "endpoint": "23.234.75.2:51820",
+  "publicKey": "7O2meGDMGbd6HXpRQi7ZiuF5l4JQAoV7BejdNgiLZFQ="
+ },
+ "us-lax-wg-008": {
+  "endpoint": "23.234.75.127:51820",
+  "publicKey": "8qtzkafLNGJkfgtuYc8bPeKN0apyyZrZ3Pq4tCkqIxc="
+ },
+ "us-lax-wg-202": {
+  "endpoint": "169.150.203.15:51820",
+  "publicKey": "SDnciTlujuy2APFTkhzfq5X+LDi+lhfU38wI2HBCxxs="
+ },
+ "us-lax-wg-203": {
+  "endpoint": "169.150.203.28:51820",
+  "publicKey": "W6/Yamxmfx3geWTwwtBbJe/J8UdEzOfa6M+cEpNPIwg="
+ },
+ "us-lax-wg-401": {
+  "endpoint": "146.70.173.2:51820",
+  "publicKey": "an2dbqsj064QX7C42HWZ5bz2ZxJZJh82HxmtB1y8HWY="
+ },
+ "us-lax-wg-402": {
+  "endpoint": "146.70.173.130:51820",
+  "publicKey": "AGk8UoZF+3wlkj/Tk+1V0kNri8wgTLKp4mfBk+YLkyA="
+ },
+ "us-lax-wg-403": {
+  "endpoint": "146.70.172.2:51820",
+  "publicKey": "4I8IzcTynn1of+k3EIoGtp6+pgfc/i0NiGWpOTqrcUs="
+ },
+ "us-lax-wg-404": {
+  "endpoint": "146.70.172.130:51820",
+  "publicKey": "T3kE4PN6VEKT8d0BcFNtEVBpk6RbnewduAOOv6CU/S8="
+ },
+ "us-lax-wg-405": {
+  "endpoint": "89.45.4.130:51820",
+  "publicKey": "/UoBLN1GsLrZVbA+fCKadPE73nVdQB5VFV9YBqRuuk8="
+ },
+ "us-lax-wg-406": {
+  "endpoint": "146.70.174.2:51820",
+  "publicKey": "mhydb+/9ryFX1UUsg9O20Bo8CmGSx0S6ntwgPJwWlhU="
+ },
+ "us-lax-wg-601": {
+  "endpoint": "23.162.40.3:51820",
+  "publicKey": "oA6/33kBggrBOJ7z+uo5gZW6L1w2zYcCILKXXax8knY="
+ },
+ "us-lax-wg-602": {
+  "endpoint": "23.162.40.127:51820",
+  "publicKey": "oLu1H6C8YaoWtmaPzAFboFX8r102Wb1uma9spVPqAX8="
+ },
+ "us-lax-wg-603": {
+  "endpoint": "23.159.216.3:51820",
+  "publicKey": "qeojNB247YQbT0/ysFyZDjs9RJ6Y4bFaKCLu6PjeMxA="
+ },
+ "us-lax-wg-604": {
+  "endpoint": "23.159.216.127:51820",
+  "publicKey": "GKl6nhOl96/1AJtVCdEZpOO6F0BS5/TMkrjdH2fb93A="
+ },
+ "us-lax-wg-605": {
+  "endpoint": "23.160.24.3:51820",
+  "publicKey": "DbZksYqiYPGxOEF7iIaAiyN4+hZc+8HcuMMqpLW3XmA="
+ },
+ "us-lax-wg-606": {
+  "endpoint": "23.160.24.127:51820",
+  "publicKey": "AW1YO/vYtXJioBmD8BhSGpz1DQNIQeU+jOu+3F7KBDY="
+ },
+ "us-lax-wg-607": {
+  "endpoint": "23.168.216.3:51820",
+  "publicKey": "ItEcyDXwTXtq6bQubbO6lY0K/oh0dfk26AV+muU+Ah4="
+ },
+ "us-lax-wg-608": {
+  "endpoint": "23.168.216.127:51820",
+  "publicKey": "ikLR1TUKk+PTWFnydqwZ9m0HaD1dPaMNI9DwZTvzYBs="
+ },
+ "us-mia-wg-001": {
+  "endpoint": "45.134.142.219:51820",
+  "publicKey": "FVEKAMJqaJU2AwWn5Mg9TK9IAfJc4XDUmSzEeC/VXGs="
+ },
+ "us-mia-wg-002": {
+  "endpoint": "45.134.142.206:51820",
+  "publicKey": "H5t7PsMDnUAHrR8D2Jt3Mh6N6w43WmCzrOHShlEU+zw="
+ },
+ "us-mia-wg-003": {
+  "endpoint": "45.134.142.193:51820",
+  "publicKey": "N/3F0QvCuiWWzCwaJmnPZO53LZrKn6sr7rItecrQSQY="
+ },
+ "us-mia-wg-101": {
+  "endpoint": "146.70.187.2:51820",
+  "publicKey": "Mn0lrr3cYuJQyIqWGSWv99MwJAS+VqlYmODpOpY3e0U="
+ },
+ "us-mia-wg-102": {
+  "endpoint": "146.70.187.130:51820",
+  "publicKey": "4X0whnzbu8PkdJd9znks3vXx4JyI0asFf/241XjPdks="
+ },
+ "us-mia-wg-103": {
+  "endpoint": "135.136.36.2:51820",
+  "publicKey": "AvtyY8vuNyROYZQYnBCk5UTsfxb8J43Ztm9cjuHMBUg="
+ },
+ "us-mkc-wg-001": {
+  "endpoint": "23.234.116.3:51820",
+  "publicKey": "0EwMQYJ2uo6xu0C3lOEfsxMdc4NpFOURVc0JPJqkhlI="
+ },
+ "us-mkc-wg-002": {
+  "endpoint": "23.234.116.127:51820",
+  "publicKey": "XeYfktwZerrhrXzVVEd9FQUw5MaUwv2gZmkTJWK8wSU="
+ },
+ "us-mkc-wg-003": {
+  "endpoint": "23.234.117.3:51820",
+  "publicKey": "FOPZvXEnM1XWHH+WY17JX25N4EwJz6SSmqmAxP5y7CA="
+ },
+ "us-mkc-wg-004": {
+  "endpoint": "23.234.117.127:51820",
+  "publicKey": "8ueNKHj+2nbTpnnv4MpxY98VrhtIKSMMwh0R9HF6iyE="
+ },
+ "us-mkc-wg-005": {
+  "endpoint": "23.234.118.3:51820",
+  "publicKey": "KHbQz9XJVVj5M/sK3azWfgNyybdLNOjXahnHIzYYqXY="
+ },
+ "us-mkc-wg-006": {
+  "endpoint": "23.234.118.127:51820",
+  "publicKey": "bQWDsoitERBoPnP0AXI/jCUhk4AX8cMFbhCW93wn3HM="
+ },
+ "us-mkc-wg-007": {
+  "endpoint": "23.234.119.3:51820",
+  "publicKey": "e7BOh4K+tNWSnwUMWKI7yDCiskyamqXtpLjcg00KTn8="
+ },
+ "us-mkc-wg-008": {
+  "endpoint": "23.234.119.127:51820",
+  "publicKey": "9PByPs4okeg0lWhPYkW7tuyw1XKy5+BKhgVuQbxSOk4="
+ },
+ "us-mkc-wg-101": {
+  "endpoint": "155.2.191.3:51820",
+  "publicKey": "Nk6dTIVRHBQzIZ6CUrJH7l4dItXEz3XOSBwmI933WUo="
+ },
+ "us-mkc-wg-102": {
+  "endpoint": "155.2.191.53:51820",
+  "publicKey": "ie5ag1xd2x/P3fxodzB21vPbLEmqhtfqKcUs1OR0BDs="
+ },
+ "us-mkc-wg-103": {
+  "endpoint": "155.2.191.103:51820",
+  "publicKey": "5dpXegNTyOFwWswBaJxViEwrXSAgC+Je9KokpT1sdjU="
+ },
+ "us-mkc-wg-104": {
+  "endpoint": "155.2.191.153:51820",
+  "publicKey": "wugRpkJNlfAV2lE3p1UXsTfZtO8JYWEdA9ZMLFeF3G4="
+ },
+ "us-mkc-wg-105": {
+  "endpoint": "155.2.191.203:51820",
+  "publicKey": "9w1yXK8tpAKZ2au6JHcu+L7TytOYmmZo9q7qfCwa1U8="
+ },
+ "us-nyc-wg-001": {
+  "endpoint": "23.165.56.3:51820",
+  "publicKey": "8kBm0P9xz3cXVn3so1czm5mLv0dEcrM6vFCOlozQ7Hk="
+ },
+ "us-nyc-wg-002": {
+  "endpoint": "23.165.8.3:51820",
+  "publicKey": "xtX5Y0+E54jvIvubYLdTwMjCYQlBrmgNaL1tJNQyFlc="
+ },
+ "us-nyc-wg-003": {
+  "endpoint": "23.162.8.3:51820",
+  "publicKey": "hC+xgvC/KTutW4crmQx+XEyT5ihy9EIjt7dON4eK0XY="
+ },
+ "us-nyc-wg-301": {
+  "endpoint": "143.244.47.65:51820",
+  "publicKey": "IzqkjVCdJYC1AShILfzebchTlKCqVCt/SMEXolaS3Uc="
+ },
+ "us-nyc-wg-302": {
+  "endpoint": "143.244.47.78:51820",
+  "publicKey": "gH/fZJwc9iLv9fazk09J/DUWT2X7/LFXijRS15e2n34="
+ },
+ "us-nyc-wg-303": {
+  "endpoint": "143.244.47.91:51820",
+  "publicKey": "KRO+RzrFV92Ah+qpHgAMKZH2jtjRlmJ4ayl0gletY3c="
+ },
+ "us-nyc-wg-501": {
+  "endpoint": "146.70.165.2:51820",
+  "publicKey": "FMNXnFgDHNTrT9o49U8bb3Z8J90LZzVJPpRzKtJM9W8="
+ },
+ "us-nyc-wg-502": {
+  "endpoint": "146.70.165.130:51820",
+  "publicKey": "cmUR4g9aIFDa5Xnp4B6Zjyp20jwgTTMgBdhcdvDV0FM="
+ },
+ "us-nyc-wg-504": {
+  "endpoint": "146.70.166.130:51820",
+  "publicKey": "MVa5yuoYnjXJtSCeBsyvaemuaK4KFN1p78+37Nvm2m0="
+ },
+ "us-nyc-wg-505": {
+  "endpoint": "146.70.166.194:51820",
+  "publicKey": "jrjogHbVDuPxyloBldvtB51TmebNJo+4rW2JFrN33iM="
+ },
+ "us-nyc-wg-506": {
+  "endpoint": "146.70.165.66:51820",
+  "publicKey": "IjdtI6sz8ZjU5tlK3eW4HAPp+GRvHErDtqxBcr8JvTM="
+ },
+ "us-nyc-wg-602": {
+  "endpoint": "146.70.168.130:51820",
+  "publicKey": "4Lg7yQlukAMp6EX+2Ap+q4O+QIV/OEZyybtFJmN9umw="
+ },
+ "us-nyc-wg-603": {
+  "endpoint": "146.70.168.66:51820",
+  "publicKey": "s3N8Xeh6khECbgRYPk9pp5slw2uE0deOxa9rSJ6bzwE="
+ },
+ "us-nyc-wg-604": {
+  "endpoint": "146.70.171.66:51820",
+  "publicKey": "FIcFPDjxfF24xBrv+W7Bcqb2wADSWd+HAWPKYo6xZEk="
+ },
+ "us-nyc-wg-605": {
+  "endpoint": "146.70.171.130:51820",
+  "publicKey": "78nFhfPEjrfOxBkUf2ylM7w6upYBEcHXm93sr8CMTE4="
+ },
+ "us-nyc-wg-606": {
+  "endpoint": "146.70.168.194:51820",
+  "publicKey": "a8+VB6Cgah7Q5mWY860VfgU/h3Zf+pMpMdHB22e1uTQ="
+ },
+ "us-nyc-wg-801": {
+  "endpoint": "23.234.100.3:51820",
+  "publicKey": "3XVRp858LSMwQ6pA2Zo5LFGf4nIjLnuTkbXTJiNPcmo="
+ },
+ "us-nyc-wg-802": {
+  "endpoint": "23.234.100.127:51820",
+  "publicKey": "SG1mcVhXNEZDZkir3GGLA7DCltIfPr71rPW6nFzW1Rc="
+ },
+ "us-nyc-wg-803": {
+  "endpoint": "23.234.101.3:51820",
+  "publicKey": "X1ZCLofMRmOnoJiNUTokpTazaRrdtbdH8+yAFvyCMnM="
+ },
+ "us-nyc-wg-804": {
+  "endpoint": "23.234.101.127:51820",
+  "publicKey": "uNKXjnTzZE0najF3fo5HiDBkg/fCF+anDkVuBNTCfhs="
+ },
+ "us-nyc-wg-805": {
+  "endpoint": "23.234.102.3:51820",
+  "publicKey": "i97V7R9Fk5IrrbYw+k7H35i8frXOHvbES13AAoRHrWY="
+ },
+ "us-nyc-wg-806": {
+  "endpoint": "23.234.102.127:51820",
+  "publicKey": "TJxsTwqSLYLKHFJLf7Uo87GiqVXnpYFaNbiiP9qwfBE="
+ },
+ "us-nyc-wg-807": {
+  "endpoint": "23.234.103.3:51820",
+  "publicKey": "THimhBHKHZ2KeoTRURvpNIVir4nlaxx5NSYwqNuF1wk="
+ },
+ "us-nyc-wg-808": {
+  "endpoint": "23.234.103.127:51820",
+  "publicKey": "tI+Ddqg8MZ3nqXLuvA5Kzryih//XLId7IM4IEgROiFk="
+ },
+ "us-okc-wg-001": {
+  "endpoint": "23.165.232.2:51820",
+  "publicKey": "v1v1f2hxDlAaWdrT7iQQE0TWoatIvM2Jf6+8Hby4Qkk="
+ },
+ "us-okc-wg-002": {
+  "endpoint": "23.166.8.2:51820",
+  "publicKey": "PN1RftqN+nwsQUqVh56Rto3j6Na63aS3kwZLEBlGylo="
+ },
+ "us-okc-wg-003": {
+  "endpoint": "142.249.242.2:51820",
+  "publicKey": "R9uiQLlEtbnYu4tne3OIXaKdLlE9ECGJwog4xX2bgnA="
+ },
+ "us-pdx-wg-001": {
+  "endpoint": "23.167.56.2:51820",
+  "publicKey": "dpR6taod8OqVzuDdUozmYrKcXVJmOR1PWHRvPjq1WSo="
+ },
+ "us-pdx-wg-002": {
+  "endpoint": "23.166.200.3:51820",
+  "publicKey": "IjBtWfPTvIRgwfCEfyYza2RS01hbmEOx3DKLc2SMViQ="
+ },
+ "us-pdx-wg-003": {
+  "endpoint": "23.167.40.2:51820",
+  "publicKey": "Aaj6wj9KersMOSZS2vO/KM0gcin+CXqXBAWI+ODkDnE="
+ },
+ "us-phx-wg-201": {
+  "endpoint": "23.234.88.3:51820",
+  "publicKey": "8mie5kslgD63v3pZkbFmwGdj3dg5mu8Wm2Ji5kntfXA="
+ },
+ "us-phx-wg-202": {
+  "endpoint": "23.234.88.127:51820",
+  "publicKey": "I8eCMCSsFlb78N8VNaFqSJKM4Z2+3iVdlG6CvJkYEiA="
+ },
+ "us-phx-wg-203": {
+  "endpoint": "23.234.89.3:51820",
+  "publicKey": "nSeEIx++JuzqxNqLPOm2BVCXwPpR72Q3QLflDUK8tTA="
+ },
+ "us-phx-wg-204": {
+  "endpoint": "23.234.89.127:51820",
+  "publicKey": "0is4/9V/KIBWwfeuDVDlBmPa134UuV5gaFGUqI1emXY="
+ },
+ "us-phx-wg-205": {
+  "endpoint": "23.234.90.3:51820",
+  "publicKey": "sZMMs5XaQN+p0HXCK15zYV1jo7IJN7agm1Ftm7JDnnk="
+ },
+ "us-phx-wg-206": {
+  "endpoint": "23.234.90.127:51820",
+  "publicKey": "fdA7Lc9cpwb1oPy4Oa/A8sPm+RaDpW5yrdgjykde4jM="
+ },
+ "us-phx-wg-207": {
+  "endpoint": "23.234.91.3:51820",
+  "publicKey": "G5tIt92dwuvvln9nlsi/cI3Au47U94mOMgSdODRMIxs="
+ },
+ "us-phx-wg-208": {
+  "endpoint": "23.234.91.127:51820",
+  "publicKey": "4nHL/Y9efuazXJB0cx6ktdBb0L0gkITWzCFCswfCh04="
+ },
+ "us-qas-wg-101": {
+  "endpoint": "185.156.46.130:51820",
+  "publicKey": "JEuuPzZE8uE53OFhd3YFiZuwwANLqwmdXWMHPUbBwnk="
+ },
+ "us-qas-wg-102": {
+  "endpoint": "185.156.46.143:51820",
+  "publicKey": "5hlEb3AjTzVIJyYWCYvJvbgA4p25Ltfp2cYnys90LQ0="
+ },
+ "us-qas-wg-103": {
+  "endpoint": "185.156.46.156:51820",
+  "publicKey": "oD9IFZsA5sync37K/sekVXaww76MwA3IvDRpR/irZWQ="
+ },
+ "us-qas-wg-301": {
+  "endpoint": "23.234.96.2:51820",
+  "publicKey": "WUF0hoTY+kiklSDjMt2Z9kuebB6L/xTm5LcdNbwnslk="
+ },
+ "us-qas-wg-302": {
+  "endpoint": "23.234.96.127:51820",
+  "publicKey": "vwIDgSCPbEzumzi/XveunLso8yzLdOP4OdZCHFYsbkg="
+ },
+ "us-qas-wg-303": {
+  "endpoint": "23.234.97.2:51820",
+  "publicKey": "eym7onKZRi6uTtIA7SCxON/1q6zln3o5mYeYlasMeR8="
+ },
+ "us-qas-wg-304": {
+  "endpoint": "23.234.97.127:51820",
+  "publicKey": "D3xigYvUQnLnKBVNQ7KpaWpuIbGxHHB1mb/+nSf3QXI="
+ },
+ "us-qas-wg-305": {
+  "endpoint": "23.234.98.2:51820",
+  "publicKey": "hOuBVCXBzSA2eDx1cuAozt1B7Cg9M9IGCS6tedZHEkE="
+ },
+ "us-qas-wg-306": {
+  "endpoint": "23.234.98.127:51820",
+  "publicKey": "5J/CzkztJt5djDo/UiHA0jQwMOr5b7SfeY77TWmcVF0="
+ },
+ "us-qas-wg-307": {
+  "endpoint": "23.234.99.2:51820",
+  "publicKey": "aVmjjHrEAPxxg3l/19K+WSXjH4bKBpfaKkDI+6+umkc="
+ },
+ "us-qas-wg-308": {
+  "endpoint": "23.234.99.127:51820",
+  "publicKey": "lXSNRlfRVmeljwu0y7m4+M2OhveCbaMRewTbssgHDyY="
+ },
+ "us-rag-wg-201": {
+  "endpoint": "23.234.76.2:51820",
+  "publicKey": "MuKjekVqBwpSizHLNwVRl4b8bwi6aTCBOshPiOOWrEQ="
+ },
+ "us-rag-wg-202": {
+  "endpoint": "23.234.76.127:51820",
+  "publicKey": "T2diUJ97txooCDntCrB6Q29Qe0fm/hMdZDzdc9uOUgQ="
+ },
+ "us-rag-wg-203": {
+  "endpoint": "23.234.77.2:51820",
+  "publicKey": "4BioSTLTYH1qL/oYGY/z5IZ049I7oSzs5IKoFZzrgn0="
+ },
+ "us-rag-wg-204": {
+  "endpoint": "23.234.77.127:51820",
+  "publicKey": "Tk5lPM5K5qrXPWDktHH+AvcxC+UxhGSX6aILsPi33zU="
+ },
+ "us-rag-wg-205": {
+  "endpoint": "23.234.78.2:51820",
+  "publicKey": "z7vhWZ1oY+UkE7PoXF/QtofOhTNGnNfoP20al/cniyc="
+ },
+ "us-rag-wg-206": {
+  "endpoint": "23.234.78.127:51820",
+  "publicKey": "ekRrcTqihriWz4TldL2deIEbHlqwytL3pu1WV+v7zjw="
+ },
+ "us-rag-wg-207": {
+  "endpoint": "23.234.79.2:51820",
+  "publicKey": "Y16tMAXHpCEExSZJ8AL5LfskKqPqIrZWeLFbSLE/piE="
+ },
+ "us-sea-wg-001": {
+  "endpoint": "138.199.43.91:51820",
+  "publicKey": "bZQF7VRDRK/JUJ8L6EFzF/zRw2tsqMRk6FesGtTgsC0="
+ },
+ "us-sea-wg-002": {
+  "endpoint": "138.199.43.78:51820",
+  "publicKey": "Xt80FGN9eLy1vX3F29huj6oW2MnQt7ne3DMBpo525Qw="
+ },
+ "us-sea-wg-003": {
+  "endpoint": "138.199.43.65:51820",
+  "publicKey": "4ke8ZSsroiI6Sp23OBbMAU6yQmdF3xU2N8CyzQXE/Qw="
+ },
+ "us-sea-wg-401": {
+  "endpoint": "23.234.80.2:51820",
+  "publicKey": "wRvkGNE3N2UklxKajU06gbBJ3Bg7KmhZsU7a5HIFBw8="
+ },
+ "us-sea-wg-402": {
+  "endpoint": "23.234.80.127:51820",
+  "publicKey": "NBnpCxDrc0tdX91KUm5cEmQv7BSMOZqd7dS/d7piQl0="
+ },
+ "us-sea-wg-403": {
+  "endpoint": "23.234.81.2:51820",
+  "publicKey": "cJ8317JqMtNDvxvd/8z29lWurK/3sb5nFZuOY5mw3ys="
+ },
+ "us-sea-wg-404": {
+  "endpoint": "23.234.81.127:51820",
+  "publicKey": "G6+A375GVmuFCAtvwgx3SWCWhrMvdQ+cboXQ8zp2ang="
+ },
+ "us-sea-wg-405": {
+  "endpoint": "23.234.82.2:51820",
+  "publicKey": "X+efE4ntYuAEHBHU32SBMq/U0lAFEKeX5/nl3CKtrVM="
+ },
+ "us-sea-wg-406": {
+  "endpoint": "23.234.82.127:51820",
+  "publicKey": "kT695K8pTGd+I6Q4a4URU2AdXN2VAtHyi7kNSRjUEiw="
+ },
+ "us-sea-wg-407": {
+  "endpoint": "23.234.83.2:51820",
+  "publicKey": "HrhtkMqLmKtpAHiUIw7uLHwt48mDlhyLOt4+1kpNj3Y="
+ },
+ "us-sea-wg-408": {
+  "endpoint": "23.234.83.127:51820",
+  "publicKey": "tfhYXF12+7tB6bEOhqZ7eMODDv08fDMnQSBTmlau9VI="
+ },
+ "us-sfo-wg-001": {
+  "endpoint": "158.173.195.3:51820",
+  "publicKey": "mf/nsPsUZZvssmD8IqZBYda/PoPyD3mZFKEf0NkyynY="
+ },
+ "us-sfo-wg-002": {
+  "endpoint": "158.173.195.126:51820",
+  "publicKey": "sXWVQ/6I6Yj9fiA3yLqpLhnoq6qAVxkwRP7KirMRb3M="
+ },
+ "us-sjc-wg-001": {
+  "endpoint": "23.144.160.67:51820",
+  "publicKey": "FGcXuLkvErFPiTPAjtJusTtbCoFkJOK8SXHwWOeNYUM="
+ },
+ "us-sjc-wg-002": {
+  "endpoint": "23.144.160.86:51820",
+  "publicKey": "A/FGRjSdq2is0cFCBixLy5Htx5SYFXsVVs28Lv1wsCs="
+ },
+ "us-sjc-wg-003": {
+  "endpoint": "23.144.160.106:51820",
+  "publicKey": "PHvr2i7PvHljrPvbMpSQikfksXJNA/tseNeplNv1Wn8="
+ },
+ "us-sjc-wg-401": {
+  "endpoint": "79.127.217.34:51820",
+  "publicKey": "2q0LGwWvnV2qbNEAgOOHh4tvol5vGeQXJZDAbazCSBY="
+ },
+ "us-sjc-wg-402": {
+  "endpoint": "79.127.217.47:51820",
+  "publicKey": "+UZsgTzYTdG3LvqpL+V9ZkwEMiFcls32YlpuI0cqDQ4="
+ },
+ "us-sjc-wg-501": {
+  "endpoint": "23.234.92.3:51820",
+  "publicKey": "wbK8/hP/ZMr972OtanZxugSqUVt/sM/G9rnTiQ5YbSw="
+ },
+ "us-sjc-wg-502": {
+  "endpoint": "23.234.92.127:51820",
+  "publicKey": "dCHtOy+ieOOMzgpZPr557dXygpmlj9RRNCAvUQvXj3I="
+ },
+ "us-sjc-wg-503": {
+  "endpoint": "23.234.93.3:51820",
+  "publicKey": "HqWGqZbCgLxYLGHQG7P3jHYWQgc5p6ImqaxgqA97WCY="
+ },
+ "us-sjc-wg-504": {
+  "endpoint": "23.234.93.127:51820",
+  "publicKey": "hQ/UqXflXztKM2T39HmQRPpPjWP8I2r9FMqnqFWy53M="
+ },
+ "us-sjc-wg-505": {
+  "endpoint": "23.234.94.3:51820",
+  "publicKey": "v0CXmb+wIy1P+IbFA/1nYTB3KoDzFyW5k7n8vXoTxiY="
+ },
+ "us-sjc-wg-506": {
+  "endpoint": "23.234.94.127:51820",
+  "publicKey": "sjWKL/W2+21cyjEBjtMd4TQQlWTsLTUN4skYOF7YgnU="
+ },
+ "us-sjc-wg-507": {
+  "endpoint": "23.234.95.3:51820",
+  "publicKey": "IKhrTUlWJXlcH30jNV82mlWlj6NEre3PZffJ7MoT0zc="
+ },
+ "us-sjc-wg-508": {
+  "endpoint": "23.234.95.127:51820",
+  "publicKey": "rIqRJ1o3UxvuwXj9B7VDquiTZ8BtQdab4wsb4F1L7l8="
+ },
+ "us-slc-wg-301": {
+  "endpoint": "23.234.112.3:51820",
+  "publicKey": "tA/k8ouzYiVmgCRCF7TWibVzv5xRp3cgv9TJX66poGE="
+ },
+ "us-slc-wg-302": {
+  "endpoint": "23.234.112.127:51820",
+  "publicKey": "6hF/LLVCkxlW+mH6wFob5ZiDZNu2DqfEj82w8wzVnHY="
+ },
+ "us-slc-wg-303": {
+  "endpoint": "23.234.113.3:51820",
+  "publicKey": "Taa3TPPNUUcD3upveDHqpi9uaNHbeXzh6kX+sQUcM0s="
+ },
+ "us-slc-wg-304": {
+  "endpoint": "23.234.113.127:51820",
+  "publicKey": "+ru/ZmhgTYWNLyn3ZWuC57PMOU64yMfuWPZ5ow0XY3A="
+ },
+ "us-slc-wg-305": {
+  "endpoint": "23.234.114.3:51820",
+  "publicKey": "QkiwUWRNNtI+8YSK0SPCq6KeKPSohpX/8FbFZkx+uHg="
+ },
+ "us-slc-wg-306": {
+  "endpoint": "23.234.114.127:51820",
+  "publicKey": "Gv4GZOT46WQsTOAH4mYlauwFRxtpCX08BI0bzot5Piw="
+ },
+ "us-slc-wg-307": {
+  "endpoint": "23.234.115.3:51820",
+  "publicKey": "6pJrsejyhJLRotKdS+RCZez28/WqlOw6qEs1BbjQVSI="
+ },
+ "us-slc-wg-308": {
+  "endpoint": "23.234.115.127:51820",
+  "publicKey": "f7xT56F8RP9XDXW7UCxBcjgP+SAGyH+y2OZ4fieR4X8="
+ },
+ "us-txc-wg-001": {
+  "endpoint": "79.127.222.194:51820",
+  "publicKey": "+OCONjBoN5RytiPy000VOzhZsiu1tSzecmc1hl/q8hI="
+ },
+ "us-txc-wg-002": {
+  "endpoint": "79.127.222.207:51820",
+  "publicKey": "mjv8qVNwhVKO0ePAI97CRil188uwdR/VR6ihcNY/hio="
+ },
+ "us-uyk-wg-201": {
+  "endpoint": "136.176.184.3:51820",
+  "publicKey": "utm9eFUk8tH0j/dwKLJvlb6BRSfm3GZbomxr52ZDGn0="
+ },
+ "us-uyk-wg-202": {
+  "endpoint": "136.176.184.126:51820",
+  "publicKey": "8Rh2Qc+vXTREhJb/RfCcpXS13U9xSqy4Pnw4+Wwt7iE="
+ },
+ "us-was-wg-001": {
+  "endpoint": "185.213.193.3:51820",
+  "publicKey": "qD3AH8vI8MhEVc9+0+2O8zV0Gx9FfKdy7ri3Bnpzo10="
+ },
+ "us-was-wg-002": {
+  "endpoint": "185.213.193.127:51820",
+  "publicKey": "2AvJGG4MJfnJMRSR6kcha9FZMMkhJM/AtktI5DSESSI="
+ },
+ "za-jnb-wg-001": {
+  "endpoint": "154.47.30.130:51820",
+  "publicKey": "5dOGXJ9JK/Bul0q57jsuvjNnc15gRpSO1rMbxkf4J2M="
+ },
+ "za-jnb-wg-002": {
+  "endpoint": "154.47.30.143:51820",
+  "publicKey": "lTq6+yUYfYsXwBpj/u3LnYqpLhW8ZJXQQ19N/ybP2B8="
+ }
+}
