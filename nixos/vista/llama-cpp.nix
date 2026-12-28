@@ -9,7 +9,7 @@ in {
 		settings = {
 			inherit port;
 			model = "${modelDir}/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf";
-			ctx-size = 65536;
+			ctx-size = 131072;
 			spec-type = "draft-mtp";
 			spec-draft-n-max = 2;
 			temp = 1.0;
