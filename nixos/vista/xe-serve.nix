@@ -39,7 +39,7 @@ in {
 					"--kv-quant" "int8"
 					"--max-seq" "131072"
 					"--prefix-cache"
-					"--no-vision"
+					"--vision-residency" "cpu"
 				];
 			};
 			serviceConfig = {

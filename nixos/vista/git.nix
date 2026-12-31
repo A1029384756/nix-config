@@ -24,7 +24,8 @@ in
 	services.postgresqlBackup = {
 		enable = true;
 		databases = [ "forgejo" ];
-		location = "${stateDir}/pgbackup";
+		location = "/var/backup/postgresql";
+		startAt = "*-*-* 23:30:00";
 	};
 
 	services.forgejo = {

@@ -20,6 +20,7 @@
 				"/mnt/data/pocketid"
 				"/mnt/data/vaultwarden"
 				"/mnt/data/forgejo"
+				config.services.postgresqlBackup.location
 			];
 
 			pruneOpts = [
