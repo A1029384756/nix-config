@@ -9,15 +9,19 @@
     nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
 
     agenix.url = "github:ryantm/agenix";
+    agenix.inputs.nixpkgs.follows = "nixpkgs";
     determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/*";
     blog.url = "git+https://git.cstring.dev/haydengray/blog";
+    blog.inputs.nixpkgs.follows = "nixpkgs";
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
     foundryvtt.url = "github:reckenrode/nix-foundryvtt";
     nix-minecraft.url = "github:Infinidoge/nix-minecraft";
+    nix-minecraft.inputs.nixpkgs.follows = "nixpkgs";
     quadlet-nix.url = "github:SEIAROTg/quadlet-nix";
 		headscale.url = "github:juanfont/headscale";
 		solitaire.url = "git+https://git.cstring.dev/haydengray/odin-solitaire";
+		solitaire.inputs.nixpkgs.follows = "nixpkgs";
     wedding.url = "git+ssh://git@github.com/A1029384756/hayden_anna_wedding?shallow=1";
     wedding.flake = false;
 		rex.url = "https://pkgs.superlogical.com/rex/nix/snapshot.tar.gz";
