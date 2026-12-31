@@ -9,7 +9,7 @@ in {
 		settings.web.listen.port = port;
 	};
 
-	internal_service.scrutiny = {
+	internal-service.scrutiny = {
 		host = "scrutiny.vista.cstring.dev";
 		port = port;
 		ip = config.vista.tailnetIp;

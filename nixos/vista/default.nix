@@ -23,7 +23,8 @@
 		./disk-monitoring.nix
 		./solitaire.nix
 		./pancakeslicer.nix
-		./llama-cpp.nix
+		# ./llama-cpp.nix
+		./xe-serve.nix
 	];
 
 	nixpkgs = {

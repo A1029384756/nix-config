@@ -1,5 +1,5 @@
 { config, lib, ... }: let
-	cfg = config.internal_service;
+	cfg = config.internal-service;
 	inherit (lib)
 		mapAttrs'
 		mapAttrsToList
@@ -8,7 +8,7 @@
 		types
 		;
 in {
-	options.internal_service = mkOption {
+	options.internal-service = mkOption {
 		default = {};
 		description = "services only reachable on tailnet";
 		type = types.attrsOf ( types.submodule ({ name, ... }: {

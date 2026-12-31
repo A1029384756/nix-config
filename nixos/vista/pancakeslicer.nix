@@ -27,7 +27,7 @@
 		};
 	};
 
-	internal_service.pancakeslicer = {
+	internal-service.pancakeslicer = {
 		host = "slicer.cstring.dev";
 		port = 6868;
 		ip = config.vista.tailnetIp;
