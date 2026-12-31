@@ -1,5 +1,12 @@
 { inputs, ... }:
 let
+	foundryPkgs = import inputs.foundryvtt.inputs.nixpkgs {
+		system = "x86_64-linux";
+		config.allowUnfreePredicate = pkg:
+			builtins.elem (inputs.nixpkgs.lib.getName pkg) [ "FoundryVTT" "FoundryVTT-Linux" ];
+	};
+	foundryPackage = foundryPkgs.callPackage "${inputs.foundryvtt}/pkgs/foundryvtt" { };
+
 	foundry_instance = { name, version, hostAddress, localAddress }:
 		let
 			host = "cstring.dev";
@@ -24,7 +31,7 @@ let
 						hostName = host;
 						proxySSL = true;
 						proxyPort = 443;
-						package = foundryvtt.packages.x86_64-linux.foundryvtt.overrideAttrs {
+						package = foundryPackage.overrideAttrs {
 							__intentionallyOverridingVersion = true;
 							inherit version;
 						};
