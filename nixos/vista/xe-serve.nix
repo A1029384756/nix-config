@@ -47,6 +47,7 @@ in {
 				TimeoutStartSec = 900;
 				ExecStartPost = pkgs.writeShellScript "xe-serve-wait-ready" ''
 					until ${pkgs.curl}/bin/curl -sf -m 5 -o /dev/null http://127.0.0.1:${toString backendPort}/health; do
+						kill -0 "$MAINPID" 2>/dev/null || exit 1
 						sleep 1
 					done
 				'';

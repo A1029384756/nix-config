@@ -102,6 +102,8 @@
 		kernelPackages = pkgs.linuxPackages_latest;
 	};
 
+	systemd.settings.Manager.RuntimeWatchdogSec = "60s";
+
 	security.sudo = {
 		enable = true;
 		wheelNeedsPassword = false;
