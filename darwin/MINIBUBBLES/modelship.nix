@@ -1,8 +1,8 @@
-{ config, lib, pkgs, ... }:
+{ config, lib, pkgs, user, ... }:
 let
 	port = 8090;
-	modelDir = "/mnt/data/models/modelship";
-	image = "ghcr.io/modelship-ai/modelship:latest-vulkan";
+	home = "/Users/${user}";
+
 	modelsYaml = pkgs.writeText "modelship-models.yaml" (lib.generators.toYAML {} {
 		models = [
 			{
@@ -11,7 +11,11 @@ let
 				usecase = "generate";
 				loader = "llama_server";
 				num_cpus = 4;
-				llama_server_config.threads = 4;
+				num_gpus = 1;
+				llama_server_config = {
+					threads = 4;
+					n_ctx = 16384;
+				};
 			}
 			{
 				name = "parakeet";
@@ -42,36 +46,26 @@ let
 		];
 	});
 in {
-	virtualisation.quadlet.containers.modelship = {
-		autoStart = true;
-		containerConfig = {
-			inherit image;
-			devices = [ "/dev/dri" ];
-			addGroups = [ (toString config.users.groups.render.gid) ];
-			shmSize = "8g";
-			publishPorts = [ "127.0.0.1:${toString port}:8000" ];
-			volumes = [
-				"${modelsYaml}:/models.yaml:ro"
-				"${modelDir}:/data"
-			];
-			exec = [
-				"start"
-				"--config"
-				"/models.yaml"
-			];
-		};
-		serviceConfig = {
-			Restart = "on-failure";
-			TimeoutStartSec = 1800;
-			ExecStartPre = pkgs.writeShellScript "modelship-init" ''
-				install -d -m 0777 ${modelDir}
-			'';
-		};
-	};
+	launchd.daemons.modelship = {
+		environment.HOME = home;
+		script = ''
+			export PATH="$HOME/.local/bin:$PATH"
 
-	internal-service.modelship = {
-		host = "voice.vista.cstring.dev";
-		inherit port;
-		ip = config.vista.tailnetIp;
+			if [ ! -x "$HOME/.local/bin/mship" ]; then
+				${lib.getExe pkgs.uv} tool install mship
+			fi
+			if [ ! -f "$HOME/.modelship/env" ]; then
+				mship bootstrap --metal
+			fi
+
+			exec mship start --config ${modelsYaml} --openai-api-port ${toString port}
+		'';
+		serviceConfig = {
+			UserName = user;
+			RunAtLoad = true;
+			KeepAlive.SuccessfulExit = false;
+			StandardOutPath = "${home}/Library/Logs/modelship.log";
+			StandardErrorPath = "${home}/Library/Logs/modelship.err.log";
+		};
 	};
 }

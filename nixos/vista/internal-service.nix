@@ -16,6 +16,11 @@ in {
 				host = mkOption { type = types.str; };
 				port = mkOption { type = types.port; };
 				ip   = mkOption { type = types.str; };
+				target = mkOption {
+					type = types.str;
+					default = "localhost";
+					description = "where caddy reverse-proxies to; set to a tailnet IP when the service runs on another machine";
+				};
 			};
 		}));
 	};
@@ -25,7 +30,7 @@ in {
 			nameValuePair s.host {
 				extraConfig = ''
 					bind ${s.ip}
-					reverse_proxy localhost:${toString s.port}
+					reverse_proxy ${s.target}:${toString s.port}
 				'';
 		}) cfg;
 		services.headscale.settings.dns.extra_records = mapAttrsToList (_: s: {

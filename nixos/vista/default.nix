@@ -4,6 +4,7 @@
 		./disk-config.nix
 		./options.nix
 		./internal-service.nix
+		./remote-services.nix
 		./jellyfin.nix
 		./minecraft.nix
 		./network.nix
@@ -25,7 +26,6 @@
 		./pancakeslicer.nix
 		# ./llama-cpp.nix
 		./xe-serve.nix
-		./modelship.nix
 	];
 
 	nixpkgs = {

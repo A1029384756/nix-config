@@ -4,6 +4,7 @@
 		inputs.agenix.darwinModules.default
     ../modules/window_tiling
 		./forgejo.nix
+		./modelship.nix
   ];
 	age.identityPaths = [ "/var/lib/agenix/host.key" ];
   users.users.${user} = {
@@ -74,6 +75,7 @@
 		tree-sitter
 		tailscale
 		forgejo-runner
+		uv
   ];
 
   nixpkgs.config.allowUnfree = true;
