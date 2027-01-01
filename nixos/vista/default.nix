@@ -25,6 +25,7 @@
 		./pancakeslicer.nix
 		# ./llama-cpp.nix
 		./xe-serve.nix
+		./modelship.nix
 	];
 
 	nixpkgs = {
