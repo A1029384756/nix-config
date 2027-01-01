@@ -4,7 +4,6 @@
 		../shell.nix
 		../nvim.nix
 		../kitty.nix
-		../wezterm.nix
 		../git.nix
 	];
 
